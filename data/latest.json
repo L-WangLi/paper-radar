@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-25",
-  "fetched_at": "2026-12-25T04:07:12.756889Z",
+  "date": "2026-12-26",
+  "fetched_at": "2026-12-26T04:05:02.560817Z",
   "stats": {
-    "total": 169,
-    "research": 169,
-    "ai_frontier": 0,
+    "total": 212,
+    "research": 209,
+    "ai_frontier": 3,
     "sources": {
-      "arxiv": 92,
+      "arxiv": 116,
       "curated": 4,
       "crossref": 45,
-      "semantic_scholar": 0,
-      "openalex": 27,
+      "semantic_scholar": 14,
+      "openalex": 32,
       "openreview": 1,
       "huggingface": 0,
       "rss": 0
@@ -196,6 +196,229 @@
       "snippet": "The framework combines a transferable large-language-model backbone with dual-score sample selection to improve RUL learning under high-dimensional, multi-condition sensor data and limited labels."
     },
     {
+      "id": "openalex:W7254277626",
+      "title": "Aircraft-QEE: A Sensor-Derived Quantified Engineering Energy Framework for Turbofan Engine Remaining Useful Life Estimation—Robustness and Cross-Subset Evaluation Using NASA C-MAPSS",
+      "abstract": "Remaining useful life (RUL) estimation for turbofan engines is challenging because sensor trajectories are affected by operating conditions, engine-to-engine variability, and multiple degradation modes. This study evaluates Aircraft-QEE, a sensor-derived dynamic-state feature intended to complement a conventional machine-learning predictor. The latent state is constructed from operating-condition-adjusted sensor residuals and their causal temporal evolution, then propagated with a projected stochastic recursion. Experiments use the simulated NASA Commercial Modular Aero-Propulsion System Simul",
+      "authors": [
+        "Hussein Bakery Hussein Dedy"
+      ],
+      "date": "2026-12-24",
+      "source": "OpenAlex",
+      "url": "https://doi.org/10.21203/rs.3.rs-12223050/v1",
+      "pdf": "",
+      "relevance_score": 33,
+      "tags": [
+        "remaining useful life",
+        "C-MAPSS"
+      ],
+      "venue": "",
+      "doi": "https://doi.org/10.21203/rs.3.rs-12223050/v1",
+      "score_breakdown": {
+        "topic": 14,
+        "time_series": 0,
+        "dataset": 10,
+        "method": 0,
+        "freshness": 8,
+        "source": 1,
+        "negative": 0,
+        "total": 33
+      },
+      "negative_hits": [],
+      "research_question": "core_rul_phm",
+      "recommendation": "精读",
+      "decision_reason": "主题相关 14；数据集相关 10；近期 8；命中: remaining useful life, C-MAPSS",
+      "snippet": "Remaining useful life (RUL) estimation for turbofan engines is challenging because sensor trajectories are affected by operating conditions, engine-to-engine variability, and multiple degradation modes.",
+      "canonical_id": "doi:10.21203/rs.3.rs-12223050/v1"
+    },
+    {
+      "id": "openalex:W7254309460",
+      "title": "Evaluation Protocol Sensitivity in Bearing Remaining Useful Life Prediction: Evidence from Two Public Benchmarks",
+      "abstract": "An onset rule for bearing degradation determines both which vibration files enter an evaluation and the remaining useful life assigned to each file. We examined these two effects on 15 complete XJTU-SY records and six complete FEMTO records. We held out one bearing at a time within each dataset and ranked four methods by root mean square error averaged across bearings. With predictions and targets fixed, restricting the evaluation from 8268 to 3798 files moved a gated residual model from third to first. On a separate set of 2103 common files, changing only the scoring target from one based on ",
+      "authors": [
+        "Chenhui Zhao",
+        "Wai Yie Leong"
+      ],
+      "date": "2026-12-24",
+      "source": "OpenAlex",
+      "url": "https://doi.org/10.3390/machines0004770232",
+      "pdf": "",
+      "relevance_score": 29,
+      "tags": [
+        "remaining useful life",
+        "FEMTO",
+        "XJTU-SY"
+      ],
+      "venue": "",
+      "doi": "https://doi.org/10.3390/machines0004770232",
+      "score_breakdown": {
+        "topic": 12,
+        "time_series": 0,
+        "dataset": 8,
+        "method": 0,
+        "freshness": 8,
+        "source": 1,
+        "negative": 0,
+        "total": 29
+      },
+      "negative_hits": [],
+      "research_question": "core_rul_phm",
+      "recommendation": "精读",
+      "decision_reason": "主题相关 12；数据集相关 8；近期 8；命中: remaining useful life, FEMTO, XJTU-SY",
+      "snippet": "We examined these two effects on 15 complete XJTU-SY records and six complete FEMTO records.",
+      "canonical_id": "doi:10.3390/machines0004770232"
+    },
+    {
+      "id": "openalex:W7254315040",
+      "title": "Unsupervised AI-Based Early Warning for Aircraft Turbofan Engine Degradation - A Predictive-Maintenance Proof of Concept Using Feedforward and LSTM Autoencoders",
+      "abstract": "This report describes a proof-of-concept anomaly detection system for aircraft turbofan engine health monitoring using unsupervised learning. The system addresses a fundamental constraint in predictive maintenance: labelled failure data is scarce, and supervised models that require such labels are impractical for most operational fleets. A compact feedforward autoencoder (14-8-4-8-14, 322 parameters) is trained exclusively on healthy engine telemetry and learns to reconstruct the joint behaviour of fourteen sensor channels. Reconstruction error provides a continuous anomaly score that exhibits",
+      "authors": [
+        "Sumedh Singh Virk",
+        "Nithyashree Nataraj"
+      ],
+      "date": "2026-12-24",
+      "source": "OpenAlex",
+      "url": "https://doi.org/10.5281/zenodo.25590597",
+      "pdf": "",
+      "relevance_score": 26,
+      "tags": [
+        "C-MAPSS",
+        "predictive maintenance",
+        "turbofan engine degradation"
+      ],
+      "venue": "",
+      "doi": "https://doi.org/10.5281/zenodo.25590597",
+      "score_breakdown": {
+        "topic": 12,
+        "time_series": 0,
+        "dataset": 5,
+        "method": 0,
+        "freshness": 8,
+        "source": 1,
+        "negative": 0,
+        "total": 26
+      },
+      "negative_hits": [],
+      "research_question": "related",
+      "recommendation": "快读",
+      "decision_reason": "主题相关 12；数据集相关 5；近期 8；命中: C-MAPSS, predictive maintenance, turbofan engine degradation",
+      "snippet": "The system addresses a fundamental constraint in predictive maintenance: labelled failure data is scarce, and supervised models that require such labels are impractical for most operational fleets.",
+      "canonical_id": "doi:10.5281/zenodo.25590597"
+    },
+    {
+      "id": "openalex:W7254245236",
+      "title": "A Long-Term Remaining Useful Life Prediction Method for Solid Oxide Fuel Cells Based on a Bidirectional Gated Recurrent Unit with Recursive Correction",
+      "abstract": "Solid oxide fuel cells (SOFC) inevitably experience performance degradation during long-term operation, leading to a gradual decline in output voltage and a reduction in energy conversion efficiency, which in turn affects the system’s stable operation and economic viability. Therefore, accurately predicting their remaining useful life (RUL) is of great significance for ensuring system reliability and extending service life. To address the nonlinear degradation and long-term dependence of SOFC voltage sequences, this study proposes a bidirectional gated recurrent unit with recursive correction ",
+      "authors": [
+        "Bihao Che",
+        "Xianzhang Lei",
+        "Ju Huang",
+        "Yingkun Liu",
+        "Yichun Liu"
+      ],
+      "date": "2026-12-24",
+      "source": "OpenAlex",
+      "url": "https://doi.org/10.1061/jleed9.eyeng-7166",
+      "pdf": "",
+      "relevance_score": 23,
+      "tags": [
+        "remaining useful life"
+      ],
+      "venue": "",
+      "doi": "https://doi.org/10.1061/jleed9.eyeng-7166",
+      "score_breakdown": {
+        "topic": 14,
+        "time_series": 0,
+        "dataset": 0,
+        "method": 0,
+        "freshness": 8,
+        "source": 1,
+        "negative": 0,
+        "total": 23
+      },
+      "negative_hits": [],
+      "research_question": "core_rul_phm",
+      "recommendation": "精读",
+      "decision_reason": "主题相关 14；近期 8；命中: remaining useful life",
+      "snippet": "Therefore, accurately predicting their remaining useful life (RUL) is of great significance for ensuring system reliability and extending service life.",
+      "canonical_id": "doi:10.1061/jleed9.eyeng-7166"
+    },
+    {
+      "id": "openalex:W7254330920",
+      "title": "Rolling-Bearing Fault Diagnosis in Permanent Magnet Synchronous Motors Under Heavy Noise via VMD and CPO-Optimized SVM",
+      "abstract": "The operating condition of rotor bearings in permanent magnet synchronous motors (PMSMs) directly affects drive-system reliability. To address fault-feature masking by strong noise, this paper proposes the VMD-CPO-SVM diagnostic model. The crested porcupine optimizer (CPO) searches for the optimal mode number and penalty factor of variational mode decomposition (VMD). The optimal intrinsic mode function (IMF) is selected based on the minimum envelope entropy criterion, and the Hilbert envelope spectrum evaluates the prominence of fault frequencies under varying noise. A five-dimensional featur",
+      "authors": [
+        "Yuxin Zhang",
+        "Yangzhou Yin",
+        "Yu Liu",
+        "Yong Wu"
+      ],
+      "date": "2026-12-24",
+      "source": "OpenAlex",
+      "url": "https://doi.org/10.3390/sym0004683434",
+      "pdf": "",
+      "relevance_score": 22,
+      "tags": [
+        "condition monitoring",
+        "CWRU",
+        "Paderborn"
+      ],
+      "venue": "",
+      "doi": "https://doi.org/10.3390/sym0004683434",
+      "score_breakdown": {
+        "topic": 3,
+        "time_series": 0,
+        "dataset": 10,
+        "method": 0,
+        "freshness": 8,
+        "source": 1,
+        "negative": 0,
+        "total": 22
+      },
+      "negative_hits": [],
+      "research_question": "dataset_benchmark",
+      "recommendation": "对比实验",
+      "decision_reason": "主题相关 3；数据集相关 10；近期 8；命中: condition monitoring, CWRU, Paderborn",
+      "snippet": "The operating condition of rotor bearings in permanent magnet synchronous motors (PMSMs) directly affects drive-system reliability.",
+      "canonical_id": "doi:10.3390/sym0004683434"
+    },
+    {
+      "id": "openalex:W7254257988",
+      "title": "DEVELOPMENT OF A RANDOM SURVIVAL FOREST-BASED MAINTENANCE FRAMEWORK FOR PUMPS AND COMPRESSORS IN AN LNG FACILITY",
+      "abstract": "Maintenance of rotating equipment in liquefied natural gas (LNG) facilities is often scheduled using fixed intervals or engineering judgement, although historical computerized maintenance management system records can support equipment-specific failure prediction. This study developed a predictive, reliability-centred maintenance framework for centrifugal pumps and reciprocating compressors at Nigeria LNG Limited (NLNG), Bonny Island. Five years of SAP Plant Maintenance records (2019–2023), supplemented by operating-hour records from the distributed control system, yielded 484 usable records f",
+      "authors": [
+        "Awoiyeala Samuel Allison",
+        "Okwu Elemchukwu Isaac",
+        "Worgu Fortune"
+      ],
+      "date": "2026-12-24",
+      "source": "OpenAlex",
+      "url": "https://doi.org/10.58175/gjret.2026.4.2.0022",
+      "pdf": "",
+      "relevance_score": 19,
+      "tags": [
+        "remaining useful life",
+        "predictive maintenance"
+      ],
+      "venue": "",
+      "doi": "https://doi.org/10.58175/gjret.2026.4.2.0022",
+      "score_breakdown": {
+        "topic": 10,
+        "time_series": 0,
+        "dataset": 0,
+        "method": 0,
+        "freshness": 8,
+        "source": 1,
+        "negative": 0,
+        "total": 19
+      },
+      "negative_hits": [],
+      "research_question": "core_rul_phm",
+      "recommendation": "精读",
+      "decision_reason": "主题相关 10；近期 8；命中: remaining useful life, predictive maintenance",
+      "snippet": "Maintenance of rotating equipment in liquefied natural gas (LNG) facilities is often scheduled using fixed intervals or engineering judgement, although historical computerized maintenance management system records can…",
+      "canonical_id": "doi:10.58175/gjret.2026.4.2.0022"
+    },
+    {
       "id": "openalex:W7254184531",
       "title": "Code for: Which way does it transfer? Explaining and predicting direction-dependent zero-shot remaining-useful-life transfer between turbofan fleets",
       "abstract": "Code, pre-specified design, log of deviations, per-run predictions and result tables of a study of direction-dependent zero-shot remaining-useful-life transfer. Four model families (LightGBM, 1-D CNN, LSTM, constant baseline) were trained with five seeds on each of the four C-MAPSS and nine N-CMAPSS subsets and applied without target labels to every other subset of the same dataset (84 ordered pairs), under three normalisations. The release includes the label-free shift measures, the tests of the four hypotheses, a RUL-cap sensitivity run and an exploratory cross-dataset arm. No data are inclu",
@@ -356,8 +579,8 @@
       "title": "PREVISÃO DA VIDA ÚTIL REMANESCENTE DE EQUIPAMENTOS COM REDES LSTM: VALIDAÇÃO NO BENCHMARK NASA C-MAPSS E ANÁLISE DE INCERTEZA",
       "abstract": "Neste trabalho foi desenvolvido, em Python, um modelo de rede neural recorrente do tipo Long Short-Term Memory (LSTM) para estimar a vida útil remanescente (Remaining Useful Life, RUL) de equipamentos, validado no conjunto de dados simulados C-MAPSS (Commercial Modular Aero-Propulsion System Simulation), disponibilizado pela National Aeronautics and Space Administration (2025) e adotado por falta de dados industriais reais. O modelo foi treinado com séries temporais multivariadas dos quatro subconjuntos (FD001 a FD004), e suas estimativas foram comparadas com a RUL de referência da base. A con",
       "authors": [
-        "CAIO GONÇALVES DE FREITAS",
-        "JULIANO OTÁVIO GALLO FREITAS",
+        "Caio Gonçalves de Freitas",
+        "Juliano Otávio Gallo Freitas",
         "Talisson de Souza Barbosa"
       ],
       "date": "2026-12-22",
@@ -387,6 +610,44 @@
       "decision_reason": "主题相关 8；数据集相关 10；近期 8；命中: remaining useful life, C-MAPSS",
       "snippet": "Neste trabalho foi desenvolvido, em Python, um modelo de rede neural recorrente do tipo Long Short-Term Memory (LSTM) para estimar a vida útil remanescente (Remaining Useful Life, RUL) de equipamentos, validado no…",
       "canonical_id": "doi:10.47820/recima21.v7i12.9731"
+    },
+    {
+      "id": "openalex:W7253977920",
+      "title": "Explainable machine learning for predictive maintenance: Air filter clogging detection in IC engines",
+      "abstract": "Air filter clogging in internal combustion (IC) engines reduces volumetric efficiency, increases fuel consumption, and elevates emissions, thereby lowering engine performance and compromising the sustainability of the natural environment. Conventional air filter maintenance methods rely on physical inspection or pressure-drop thresholds, which lack accuracy and real-time competence. This study proposes a data-driven method for predicting air filter clogging states, such as clean, partially clogged, and heavily clogged, by using a machine learning (ML) approach. A balanced dataset of 780 record",
+      "authors": [
+        "Jagan Padmanaban",
+        "Xu Yong",
+        "N. S. Senthur",
+        "Chan Choon Kit",
+        "Elumalai PV"
+      ],
+      "date": "2026-12-22",
+      "source": "OpenAlex",
+      "url": "https://doi.org/10.1016/j.egyr.2026.109978",
+      "pdf": "",
+      "relevance_score": 19,
+      "tags": [
+        "predictive maintenance"
+      ],
+      "venue": "",
+      "doi": "https://doi.org/10.1016/j.egyr.2026.109978",
+      "score_breakdown": {
+        "topic": 10,
+        "time_series": 0,
+        "dataset": 0,
+        "method": 0,
+        "freshness": 8,
+        "source": 1,
+        "negative": 0,
+        "total": 19
+      },
+      "negative_hits": [],
+      "research_question": "related",
+      "recommendation": "快读",
+      "decision_reason": "主题相关 10；近期 8；命中: predictive maintenance",
+      "snippet": "Air filter clogging in internal combustion (IC) engines reduces volumetric efficiency, increases fuel consumption, and elevates emissions, thereby lowering engine performance and compromising the sustainability of the…",
+      "canonical_id": "doi:10.1016/j.egyr.2026.109978"
     },
     {
       "id": "openalex:W7253896454",
@@ -460,45 +721,6 @@
       "decision_reason": "主题相关 18；数据集相关 10；近期 8；命中: remaining useful life, C-MAPSS, predictive maintenance",
       "snippet": "– Predictive maintenance aims toprevent equipment failure without sacrificing more useful life than necessary.",
       "canonical_id": "title:updatecadenceanddecisionpolicyalignmentinpredictivemaintenanceanexploratorycontrolledstudyoncmapss"
-    },
-    {
-      "id": "openalex:W7253447890",
-      "title": "Online condition monitoring and fault early warning of critical equipment in the energy industry based on a multiscale dilated gated attention network",
-      "abstract": "Unplanned outages of critical rotating and electrical equipment remain a dominant source of production loss in the energy industry, and condition based maintenance requires a monitoring model that is sensitive to incipient degradation yet robust against strongly varying operating conditions. This paper proposes MDGA-Net, a multi-scale dilated gated attention network for online condition monitoring and fault early warning of critical energy equipment. The operating envelope is first partitioned into five regimes by a Gaussian mixture model and every signal is standardised inside its own regime.",
-      "authors": [
-        "Shuihai Wang",
-        "Yunlong Gao",
-        "Chengming Han",
-        "Haifeng Liu"
-      ],
-      "date": "2026-12-20",
-      "source": "OpenAlex",
-      "url": "https://doi.org/10.1117/12.3142679",
-      "pdf": "",
-      "relevance_score": 24,
-      "tags": [
-        "C-MAPSS",
-        "condition monitoring",
-        "condition based maintenance"
-      ],
-      "venue": "",
-      "doi": "https://doi.org/10.1117/12.3142679",
-      "score_breakdown": {
-        "topic": 10,
-        "time_series": 0,
-        "dataset": 5,
-        "method": 0,
-        "freshness": 8,
-        "source": 1,
-        "negative": 0,
-        "total": 24
-      },
-      "negative_hits": [],
-      "research_question": "related",
-      "recommendation": "快读",
-      "decision_reason": "主题相关 10；数据集相关 5；近期 8；命中: C-MAPSS, condition monitoring, condition based maintenance",
-      "snippet": "Unplanned outages of critical rotating and electrical equipment remain a dominant source of production loss in the energy industry, and condition based maintenance requires a monitoring model that is sensitive to…",
-      "canonical_id": "doi:10.1117/12.3142679"
     },
     {
       "id": "openalex:W7252990081",
@@ -915,6 +1137,42 @@
       "canonical_id": "title:aiforpredictivemaintenance"
     },
     {
+      "id": "arxiv:2612.25089v1",
+      "title": "Reinforcement Learning for Condition-Based Maintenance of Load-Sharing k-out-of-n Systems with Multi-State Degradation",
+      "abstract": "This paper proposes a reinforcement learning framework for condition-based maintenance of load-sharing k-out-of-n systems subject to multi-state stochastic degradation. Components deteriorate through healthy, degraded, and failed states. Because both failures and degradation reduce the effective capacity of the system, load is redistributed among the remaining components, accelerating their deterioration. This coupling is captured by a bivariate continuous-time Markov chain that tracks the numbers of failed and degraded components, with transition intensities governed by capacity-weighted load",
+      "authors": [
+        "Maryam Arabzadeh Jamali",
+        "Hoang Pham"
+      ],
+      "date": "2026-12-15",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.25089v1",
+      "pdf": "https://arxiv.org/pdf/2612.25089v1",
+      "categories": [
+        "math.OC"
+      ],
+      "relevance_score": 21,
+      "tags": [
+        "condition-based maintenance"
+      ],
+      "score_breakdown": {
+        "topic": 10,
+        "time_series": 0,
+        "dataset": 0,
+        "method": 0,
+        "freshness": 8,
+        "source": 3,
+        "negative": 0,
+        "total": 21
+      },
+      "negative_hits": [],
+      "research_question": "related",
+      "recommendation": "快读",
+      "decision_reason": "主题相关 10；近期 8；命中: condition-based maintenance",
+      "snippet": "This paper proposes a reinforcement learning framework for condition-based maintenance of load-sharing k-out-of-n systems subject to multi-state stochastic degradation.",
+      "canonical_id": "arxiv:2612.25089"
+    },
+    {
       "id": "arxiv:2612.20168v1",
       "title": "Cable Degradation Estimation and Remaining Useful Life Prediction for Distribution Networks with High EV Penetration",
       "abstract": "There has been a drastic increase in electric vehicle (EV) adoption in recent years, a trend that is expected to continue in the future. This increase in EV adoption is expected to distort traditional load profiles, leading to higher load peaks and prolonged overload of the existing power system infrastructure, especially distribution lines, due to their limited power transfer capacity. This paper addresses the challenge of fast-growing EVs by projecting future load scenarios based on different levels of EV adoption and charging schedules, followed by a thermal analysis of underground power di",
@@ -1004,7 +1262,7 @@
       "categories": [
         "eess.SY"
       ],
-      "relevance_score": 22,
+      "relevance_score": 19,
       "tags": [
         "physics-informed"
       ],
@@ -1013,15 +1271,15 @@
         "time_series": 0,
         "dataset": 0,
         "method": 1,
-        "freshness": 8,
+        "freshness": 5,
         "source": 3,
         "negative": 0,
-        "total": 22
+        "total": 19
       },
       "negative_hits": [],
       "research_question": "related",
       "recommendation": "快读",
-      "decision_reason": "主题相关 10；方法可借鉴 1；近期 8；命中: physics-informed",
+      "decision_reason": "主题相关 10；方法可借鉴 1；近期 5；命中: physics-informed",
       "snippet": "This paper proposes a physics-informed hybrid framework for online, minimum-latency SOH estimation that combines unscented Kalman filter (UKF)-based joint sta",
       "canonical_id": "arxiv:2612.17790"
     },
@@ -1333,49 +1591,6 @@
       "decision_reason": "主题相关 16；近期 5；命中: predictive maintenance, condition monitoring",
       "snippet": "",
       "canonical_id": "title:predictivemaintenanceandconditionmonitoring"
-    },
-    {
-      "id": "openalex:W7239746176",
-      "title": "AERIS: Machine Health Intelligence",
-      "abstract": "AERIS (Machine Health Intelligence) is an open-source, reproducible research platform for predictive maintenance, machine-health forecasting, uncertainty assessment, diagnostic reliability, and maintenance decision support. Version 0.2.0 substantially extends the original research demonstrator through six benchmark dataset families: AI4I 2020, NASA C-MAPSS, XJTU-SY, PRONOSTIA, CWRU/MFPT bearing research, and Paderborn bearing experiments. Key capabilities: Machine-learning-based failure classification and remaining useful life forecasting. Physical bearing vibration analysis and cross-platform",
-      "authors": [
-        "Sanket Nichit"
-      ],
-      "date": "2026-11-24",
-      "source": "OpenAlex",
-      "url": "https://doi.org/10.5281/zenodo.24522636",
-      "pdf": "",
-      "relevance_score": 46,
-      "tags": [
-        "remaining useful life",
-        "C-MAPSS",
-        "predictive maintenance",
-        "PRONOSTIA",
-        "XJTU-SY",
-        "Paderborn bearing",
-        "MFPT bearing",
-        "CWRU",
-        "Paderborn",
-        "MFPT"
-      ],
-      "venue": "",
-      "doi": "https://doi.org/10.5281/zenodo.24522636",
-      "score_breakdown": {
-        "topic": 8,
-        "time_series": 0,
-        "dataset": 32,
-        "method": 0,
-        "freshness": 5,
-        "source": 1,
-        "negative": 0,
-        "total": 46
-      },
-      "negative_hits": [],
-      "research_question": "core_rul_phm",
-      "recommendation": "精读",
-      "decision_reason": "主题相关 8；数据集相关 32；近期 5；命中: remaining useful life, C-MAPSS, predictive maintenance",
-      "snippet": "Version 0.2.0 substantially extends the original research demonstrator through six benchmark dataset families: AI4I 2020, NASA C-MAPSS, XJTU-SY, PRONOSTIA, CWRU/MFPT bearing research, and Paderborn bearing experiments.",
-      "canonical_id": "doi:10.5281/zenodo.24522636"
     },
     {
       "id": "arxiv:2611.31880v1",
@@ -1831,7 +2046,7 @@
         "cs.LG",
         "cs.PF"
       ],
-      "relevance_score": 34,
+      "relevance_score": 32,
       "tags": [
         "prognostics and health management",
         "transformer",
@@ -1843,15 +2058,15 @@
         "time_series": 0,
         "dataset": 9,
         "method": 3,
-        "freshness": 5,
+        "freshness": 3,
         "source": 3,
         "negative": 0,
-        "total": 34
+        "total": 32
       },
       "negative_hits": [],
       "research_question": "method_transfer",
       "recommendation": "方法借鉴",
-      "decision_reason": "主题相关 14；数据集相关 9；方法可借鉴 3；近期 5；命中: prognostics and health management, transformer, CMAPSS",
+      "decision_reason": "主题相关 14；数据集相关 9；方法可借鉴 3；近期 3；命中: prognostics and health management, transformer, CMAPSS",
       "snippet": "Transfer turns out to be task-dependent: a compact channel-independent Transformer encoder (801,808 parameters) pretrained with masked patch prediction raises fault-classification macro-F1 from 0.350 to 0.812 on CWRU…",
       "canonical_id": "arxiv:2610.35280"
     },
@@ -2368,6 +2583,43 @@
       "canonical_id": "arxiv:2609.40071"
     },
     {
+      "id": "arxiv:2609.38474v1",
+      "title": "Condition-Based Maintenance of Degrading Assets underIntermittent Accessibility",
+      "abstract": "Many maintenance models implicitly assume that maintenance can be performed whenever intervention is warranted. In practice, however, environmental uncertainty, such as weather and sea conditions, can make maintenance opportunities intermittent and dynamically evolving. We consider a degrading asset for which preventive maintenance may be performed before failure, but intervention is possible only when the asset is accessible. Accessibility evolves stochastically over time and therefore affects not only whether maintenance can be performed now, but also the value of waiting for future opportun",
+      "authors": [
+        "Muhammet Ceyhan Sahin",
+        "Murat Yildirim",
+        "Onur A. Kilic"
+      ],
+      "date": "2026-09-29",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2609.38474v1",
+      "pdf": "https://arxiv.org/pdf/2609.38474v1",
+      "categories": [
+        "eess.SY"
+      ],
+      "relevance_score": 16,
+      "tags": [
+        "condition-based maintenance"
+      ],
+      "score_breakdown": {
+        "topic": 10,
+        "time_series": 0,
+        "dataset": 0,
+        "method": 0,
+        "freshness": 3,
+        "source": 3,
+        "negative": 0,
+        "total": 16
+      },
+      "negative_hits": [],
+      "research_question": "related",
+      "recommendation": "快读",
+      "decision_reason": "主题相关 10；近期 3；命中: condition-based maintenance",
+      "snippet": "Many maintenance models implicitly assume that maintenance can be performed whenever intervention is warranted.",
+      "canonical_id": "arxiv:2609.38474"
+    },
+    {
       "id": "doi:10.1201/9781003350996-7",
       "title": "Prognostics and Health Management (PHM) against Fatigue",
       "abstract": "",
@@ -2515,6 +2767,126 @@
       "decision_reason": "主题相关 19；近期 3；命中: remaining useful life, RUL estimation",
       "snippet": "This feasibility study presents a Hidden Markov Model (HMM)-based methodology for the Remaining Useful Life (RUL) estimation of rolling element bearings when the training vibration signals differ significantly from…",
       "canonical_id": "arxiv:2609.27481"
+    },
+    {
+      "id": "arxiv:2609.25179v1",
+      "title": "Multi-Term Fourier Graph Neural Network with Sample Relationship Learning for Enhanced Remaining Useful Life Prediction",
+      "abstract": "Predicting the remaining useful life (RUL) is essential for effective predictive maintenance. Spatio-Temporal Graph Neural Networks (ST-GNNs), which can model both temporal and spatial relationships by representing time series data as a sequence of graphs, have shown exceptional performance in RUL prediction. However, current ST-GNNs face several drawbacks. First, they require domain expertise or significant computational power to establish graph structures prior to deploying GNNs. Second, the models are restricted to capture temporal dependencies within a predefined fixed-size lookback window",
+      "authors": [
+        "Ya Song",
+        "Laurens Bliek",
+        "Yaoxin Wu",
+        "Yingqian Zhang"
+      ],
+      "date": "2026-09-21",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2609.25179v1",
+      "pdf": "https://arxiv.org/pdf/2609.25179v1",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "relevance_score": 36,
+      "tags": [
+        "remaining useful life",
+        "predictive maintenance",
+        "RUL prediction",
+        "CMAPSS"
+      ],
+      "score_breakdown": {
+        "topic": 22,
+        "time_series": 3,
+        "dataset": 5,
+        "method": 0,
+        "freshness": 3,
+        "source": 3,
+        "negative": 0,
+        "total": 36
+      },
+      "negative_hits": [],
+      "research_question": "core_rul_phm",
+      "recommendation": "精读",
+      "decision_reason": "主题相关 22；数据集相关 5；时间序列 3；近期 3；命中: remaining useful life, predictive maintenance, RUL prediction",
+      "snippet": "Predicting the remaining useful life (RUL) is essential for effective predictive maintenance.",
+      "canonical_id": "arxiv:2609.25179"
+    },
+    {
+      "id": "arxiv:2609.24250v2",
+      "title": "Explainable Predictive Condition-based Maintenance of Naval-Propulsion Systems using Fuzzy Logic",
+      "abstract": "The shipping industry has a significant impact on the global economy, emphasizing the need for operational availability and safety through the use of effective maintenance techniques. During the last decades, predictive maintenance (PdM) has emerged as a promising solution compared to the existing conventional maintenance systems. This is because it offers several advantageous functions, such as damage predictions for vessel components, reduced downtime, improved and extended life of machinery, as well as higher safety during voyages. However, existing methodologies developed for performing Pd",
+      "authors": [
+        "Dionisis Kalogeropoulos",
+        "Georgia Sovatzidi",
+        "Panagiotis G. Kalozoumis",
+        "Dimitris K. Iakovidis"
+      ],
+      "date": "2026-09-21",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2609.24250v2",
+      "pdf": "https://arxiv.org/pdf/2609.24250v2",
+      "categories": [
+        "cs.LG"
+      ],
+      "relevance_score": 20,
+      "tags": [
+        "predictive maintenance",
+        "condition-based maintenance"
+      ],
+      "score_breakdown": {
+        "topic": 14,
+        "time_series": 0,
+        "dataset": 0,
+        "method": 0,
+        "freshness": 3,
+        "source": 3,
+        "negative": 0,
+        "total": 20
+      },
+      "negative_hits": [],
+      "research_question": "related",
+      "recommendation": "快读",
+      "decision_reason": "主题相关 14；近期 3；命中: predictive maintenance, condition-based maintenance",
+      "snippet": "During the last decades, predictive maintenance (PdM) has emerged as a promising solution compared to the existing conventional maintenance systems.",
+      "canonical_id": "arxiv:2609.24250"
+    },
+    {
+      "id": "arxiv:2609.21932v3",
+      "title": "Joint Remaining Useful Life Prediction and Capacity Estimation of Lithium-Ion Batteries Using Partial-Charging Data",
+      "abstract": "Joint remaining useful life (RUL) prediction and capacity estimation require representations of both gradual degradation and recent battery behavior. This paper presents a cross-expert framework using partial-charging measurements without requiring measured historical full-cycle capacity as an input. The RUL Expert captures long-term degradation from nominal 10-min segments sampled across a 30-cycle history, while the Capacity Expert characterizes recent battery behavior from statistical descriptors of nominal 40-min segments over ten consecutive cycles. Their complementary representations are",
+      "authors": [
+        "Khoa Tran",
+        "Ho-Si-Hung Nguyen",
+        "Phone Wai Yan Moe",
+        "Hung-Cuong Trinh",
+        "Thi-Hoang-Giang Tran"
+      ],
+      "date": "2026-09-18",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2609.21932v3",
+      "pdf": "https://arxiv.org/pdf/2609.21932v3",
+      "categories": [
+        "cs.LG"
+      ],
+      "relevance_score": 20,
+      "tags": [
+        "remaining useful life"
+      ],
+      "score_breakdown": {
+        "topic": 14,
+        "time_series": 0,
+        "dataset": 0,
+        "method": 0,
+        "freshness": 3,
+        "source": 3,
+        "negative": 0,
+        "total": 20
+      },
+      "negative_hits": [],
+      "research_question": "core_rul_phm",
+      "recommendation": "精读",
+      "decision_reason": "主题相关 14；近期 3；命中: remaining useful life",
+      "snippet": "Joint remaining useful life (RUL) prediction and capacity estimation require representations of both gradual degradation and recent battery behavior.",
+      "canonical_id": "arxiv:2609.21932"
     },
     {
       "id": "arxiv:2609.20535v1",
@@ -2674,6 +3046,46 @@
       "decision_reason": "主题相关 8；近期 3；命中: state of health",
       "snippet": "Effective use of battery storage depends on reliable estimation of its state of health (SOH) and state of charge (SOC).",
       "canonical_id": "arxiv:2609.04487"
+    },
+    {
+      "id": "arxiv:2609.02190v1",
+      "title": "A physics-enhanced bidirectional multi-order graph fusion network for interpretable bearing remaining useful life prediction",
+      "abstract": "Accurate prediction of bearing remaining useful life (RUL) is a key challenge for intelligent maintenance. Although deep learning-based prediction methods have showed effectiveness, existing methods still have limitations in learning nonlinear bearing degradation processes and model interpretability. Especially in engineering applications, the \"black box\" nature of deep learning models can easily raise concerns about their reliability. Therefore, we propose a physics-enhanced bidirectional multi-order graph fusion network for interpretable bearing RUL prediction. Our network mines complementar",
+      "authors": [
+        "Haoxuan Zhang",
+        "Dinghao Yang",
+        "Kangning Zhang",
+        "Shaoyong Guo",
+        "Haisheng Li"
+      ],
+      "date": "2026-09-02",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2609.02190v1",
+      "pdf": "https://arxiv.org/pdf/2609.02190v1",
+      "categories": [
+        "cs.CE"
+      ],
+      "relevance_score": 26,
+      "tags": [
+        "remaining useful life",
+        "RUL prediction"
+      ],
+      "score_breakdown": {
+        "topic": 20,
+        "time_series": 0,
+        "dataset": 0,
+        "method": 0,
+        "freshness": 3,
+        "source": 3,
+        "negative": 0,
+        "total": 26
+      },
+      "negative_hits": [],
+      "research_question": "core_rul_phm",
+      "recommendation": "精读",
+      "decision_reason": "主题相关 20；近期 3；命中: remaining useful life, RUL prediction",
+      "snippet": "Accurate prediction of bearing remaining useful life (RUL) is a key challenge for intelligent maintenance.",
+      "canonical_id": "arxiv:2609.02190"
     },
     {
       "id": "arxiv:2608.30593v1",
@@ -2837,6 +3249,86 @@
       "canonical_id": "arxiv:2609.22160"
     },
     {
+      "id": "arxiv:2608.25176v1",
+      "title": "Lowering the Barrier to AI-Driven Inspection: A No-Code Workflow for Automated Structural Defect Detection",
+      "abstract": "Structural health monitoring (SHM) is essential in modern engineering, providing data for condition-based maintenance, lifecycle assessment, and predictive decision-making. Traditionally, SHM relied on visual inspection to detect defects such as cracks and deformations. Early computer vision (CV) methods, including thresholding, edge detection, and handcrafted features, aimed to automate this process but were highly sensitive to noise, imaging variations, and multiscale defects, limiting their reliability. Recent advances in machine learning, particularly convolutional neural networks (CNNs) a",
+      "authors": [
+        "Michael Holm",
+        "Tanner McElroy",
+        "Xinghang Zhang",
+        "Guang Lin"
+      ],
+      "date": "2026-08-25",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2608.25176v1",
+      "pdf": "https://arxiv.org/pdf/2608.25176v1",
+      "categories": [
+        "cs.CV",
+        "cs.LG",
+        "eess.IV"
+      ],
+      "relevance_score": 17,
+      "tags": [
+        "predictive maintenance",
+        "condition-based maintenance"
+      ],
+      "score_breakdown": {
+        "topic": 11,
+        "time_series": 0,
+        "dataset": 0,
+        "method": 0,
+        "freshness": 3,
+        "source": 3,
+        "negative": 0,
+        "total": 17
+      },
+      "negative_hits": [],
+      "research_question": "related",
+      "recommendation": "快读",
+      "decision_reason": "主题相关 11；近期 3；命中: predictive maintenance, condition-based maintenance",
+      "snippet": "Structural health monitoring (SHM) is essential in modern engineering, providing data for condition-based maintenance, lifecycle assessment, and predictive decision-making.",
+      "canonical_id": "arxiv:2608.25176"
+    },
+    {
+      "id": "arxiv:2608.22569v1",
+      "title": "Integrating Prognostics, Maintenance, and Tail Assignment under Remaining Useful Life Uncertainty: A Stochastic Optimisation Approach for Airline Reliability",
+      "abstract": "Ensuring reliability, safety, and economic efficiency in airline operations requires maintenance and fleet scheduling strategies that explicitly account for uncertainty in Remaining Useful Life (RUL) predictions. However, the integration of prognostic uncertainty into operational decision-making remains a major challenge. In practice, tail assignment (TA) and maintenance scheduling (MS) are typically optimized separately or sequentially, thereby limiting the effective use of predictive health information despite their strong interdependencies. This paper proposes a unified optimisation framewo",
+      "authors": [
+        "Benno Käslin",
+        "Marta Ribeiro",
+        "Dimitrios Zarouchas",
+        "Manuel Arias Chao"
+      ],
+      "date": "2026-08-23",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2608.22569v1",
+      "pdf": "https://arxiv.org/pdf/2608.22569v1",
+      "categories": [
+        "eess.SY"
+      ],
+      "relevance_score": 25,
+      "tags": [
+        "remaining useful life",
+        "predictive maintenance"
+      ],
+      "score_breakdown": {
+        "topic": 19,
+        "time_series": 0,
+        "dataset": 0,
+        "method": 0,
+        "freshness": 3,
+        "source": 3,
+        "negative": 0,
+        "total": 25
+      },
+      "negative_hits": [],
+      "research_question": "core_rul_phm",
+      "recommendation": "精读",
+      "decision_reason": "主题相关 19；近期 3；命中: remaining useful life, predictive maintenance",
+      "snippet": "Ensuring reliability, safety, and economic efficiency in airline operations requires maintenance and fleet scheduling strategies that explicitly account for uncertainty in Remaining Useful Life (RUL) predictions.",
+      "canonical_id": "arxiv:2608.22569"
+    },
+    {
       "id": "arxiv:2608.18742v1",
       "title": "Regularised Iterative Generalised Least Squares with Optimal Selection of the Hyper-Parameter for Identifying Nonlinear Phenomenological Models",
       "abstract": "In some fields currently dominated by empirical approaches, such as state of health (SoH) prediction for lithium-ion batteries, phenomenological models motivated by quasi-physical thinking contain parameters to be estimated from experimental data. Often the structure of such models yields fully or partially confounded parameters, which are difficult or even impossible to estimate reliably. To preserve the desired model formulation and simultaneously improve the numerical conditioning for the problem we introduce a ridge regression scheme. An automated method is provided, based on information t",
@@ -2953,6 +3445,83 @@
       "canonical_id": "arxiv:2608.10047"
     },
     {
+      "id": "arxiv:2608.08932v1",
+      "title": "Two-stage monitoring design and budgeted condition-based maintenance for LED lighting systems: a gamma-process-based ensemble Kalman filter approach",
+      "abstract": "Light-emitting diode (LED) luminaires degrade gradually during operation, reducing working plane (WP) illuminance and increasing the risk of inadequate indoor lighting. Because individual luminaire degradation states are difficult to measure directly after installation, this paper estimates latent luminaire degradation states from sparse in situ WP illuminance measurements. A two-stage monitoring design and budgeted condition-based maintenance (CBM) optimization framework is proposed. At the design stage, Radiance simulations are used to construct a linear-Gaussian observation model that maps ",
+      "authors": [
+        "Haohao Shi",
+        "Huy Truong-Ba",
+        "Michael E. Cholette",
+        "Brenden Harris",
+        "Juan Montes"
+      ],
+      "date": "2026-08-09",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2608.08932v1",
+      "pdf": "https://arxiv.org/pdf/2608.08932v1",
+      "categories": [
+        "eess.SY"
+      ],
+      "relevance_score": 19,
+      "tags": [
+        "degradation prediction",
+        "condition-based maintenance"
+      ],
+      "score_breakdown": {
+        "topic": 13,
+        "time_series": 0,
+        "dataset": 0,
+        "method": 0,
+        "freshness": 3,
+        "source": 3,
+        "negative": 0,
+        "total": 19
+      },
+      "negative_hits": [],
+      "research_question": "related",
+      "recommendation": "快读",
+      "decision_reason": "主题相关 13；近期 3；命中: degradation prediction, condition-based maintenance",
+      "snippet": "A two-stage monitoring design and budgeted condition-based maintenance (CBM) optimization framework is proposed.",
+      "canonical_id": "arxiv:2608.08932"
+    },
+    {
+      "id": "arxiv:2608.05925v1",
+      "title": "Local-Global Feature Mixer and Trend-Guided Consistent Learning for Remaining Useful Life Prediction of Rotating Machinery",
+      "abstract": "Degradation process (DP) modeling is widely used for remaining useful life (RUL) prediction, particularly when run-to-failure data are limited. Neural networks can present complex degradation trajectories without prescribing a fixed degradation function; however, recursive health indicator (HI) forecasting is prone to error accumulation and may fail to preserve the irreversible degradation trend over long horizons. To address these limitations, this study proposes a local-global feature mixer (LGFM) and trend-guided rollout-consistent (TG-RC) loss. The LGFM combines the original HI sequence wi",
+      "authors": [
+        "Hanbyeol Park",
+        "Hyerim Bae"
+      ],
+      "date": "2026-08-06",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2608.05925v1",
+      "pdf": "https://arxiv.org/pdf/2608.05925v1",
+      "categories": [
+        "cs.CE"
+      ],
+      "relevance_score": 27,
+      "tags": [
+        "remaining useful life",
+        "RUL prediction"
+      ],
+      "score_breakdown": {
+        "topic": 21,
+        "time_series": 0,
+        "dataset": 0,
+        "method": 0,
+        "freshness": 3,
+        "source": 3,
+        "negative": 0,
+        "total": 27
+      },
+      "negative_hits": [],
+      "research_question": "core_rul_phm",
+      "recommendation": "精读",
+      "decision_reason": "主题相关 21；近期 3；命中: remaining useful life, RUL prediction",
+      "snippet": "Degradation process (DP) modeling is widely used for remaining useful life (RUL) prediction, particularly when run-to-failure data are limited.",
+      "canonical_id": "arxiv:2608.05925"
+    },
+    {
       "id": "doi:10.1088/3049-4761/ae8547",
       "title": "A failure-efficient prediction of remaining useful life",
       "abstract": "",
@@ -2987,6 +3556,47 @@
       "decision_reason": "主题相关 10；近期 3；命中: remaining useful life",
       "snippet": "",
       "canonical_id": "title:afailureefficientpredictionofremainingusefullife"
+    },
+    {
+      "id": "arxiv:2608.05221v1",
+      "title": "A System for Train Condition Monitoring and Structural Health Assessment of Rail Vehicles",
+      "abstract": "The ongoing digitalization of rail systems and the increasing use of artificial intelligence (AI) are fundamentally transforming the design, operation, and maintenance of rail vehicles. While fully automated operation at Grade of Automation 4 (GoA4) is well established in metro systems, its deployment in mainline rail remains limited. This is primarily due to stringent safety requirements and the complexity of open operational environments. Current perception systems based on cameras, radar, and lidar are effective in detecting objects but provide limited capability for reliably identifying im",
+      "authors": [
+        "Maximilian Posner",
+        "Martin Dazer",
+        "Daniela Lauer",
+        "Robert Winkler-Höhn",
+        "Mathilde Laporte"
+      ],
+      "date": "2026-08-05",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2608.05221v1",
+      "pdf": "https://arxiv.org/pdf/2608.05221v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "relevance_score": 22,
+      "tags": [
+        "predictive maintenance",
+        "condition monitoring",
+        "condition-based maintenance"
+      ],
+      "score_breakdown": {
+        "topic": 16,
+        "time_series": 0,
+        "dataset": 0,
+        "method": 0,
+        "freshness": 3,
+        "source": 3,
+        "negative": 0,
+        "total": 22
+      },
+      "negative_hits": [],
+      "research_question": "core_rul_phm",
+      "recommendation": "精读",
+      "decision_reason": "主题相关 16；近期 3；命中: predictive maintenance, condition monitoring, condition-based maintenance",
+      "snippet": "The ongoing digitalization of rail systems and the increasing use of artificial intelligence (AI) are fundamentally transforming the design, operation, and maintenance of rail vehicles.",
+      "canonical_id": "arxiv:2608.05221"
     },
     {
       "id": "arxiv:2608.01819v1",
@@ -3192,6 +3802,44 @@
       "summary": "本论文提出了一种基于联邦纵向生存建模的协作系统故障预测方法，旨在解决由于隐私或专有限制而无法集中存储的传感器轨迹和故障时间记录的问题。研究通过时间事件建模框架，估计故障风险、可靠性和剩余使用寿命。"
     },
     {
+      "id": "arxiv:2607.23454v2",
+      "title": "Generalization bounds and sample complexity for remaining useful life prediction from complete degradation trajectories",
+      "abstract": "Data-driven remaining useful life (RUL) prediction requires complete degradation trajectories for training, yet such run-to-failure data are scarce and expensive. Practitioners currently lack principled guidance on how many failure examples suffice for a given model and accuracy target. This paper develops a sample complexity framework for RUL prediction comprising seven main results organized around three themes. First, we establish fundamental learning rates: a distribution-free generalization bound shows that the uniform deviation of the mean squared error decreases as $O(B^{2}\\sqrt{p/n})$,",
+      "authors": [
+        "Huy Hoang Le",
+        "Kim-Anh Nguyen"
+      ],
+      "date": "2026-07-26",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2607.23454v2",
+      "pdf": "https://arxiv.org/pdf/2607.23454v2",
+      "categories": [
+        "cs.LG"
+      ],
+      "relevance_score": 26,
+      "tags": [
+        "remaining useful life",
+        "RUL prediction"
+      ],
+      "score_breakdown": {
+        "topic": 20,
+        "time_series": 0,
+        "dataset": 0,
+        "method": 0,
+        "freshness": 3,
+        "source": 3,
+        "negative": 0,
+        "total": 26
+      },
+      "negative_hits": [],
+      "research_question": "core_rul_phm",
+      "recommendation": "精读",
+      "decision_reason": "主题相关 20；近期 3；命中: remaining useful life, RUL prediction",
+      "snippet": "Data-driven remaining useful life (RUL) prediction requires complete degradation trajectories for training, yet such run-to-failure data are scarce and expensive.",
+      "canonical_id": "arxiv:2607.23454",
+      "summary": "本文提出了一种样本复杂度框架，用于剩余使用寿命（RUL）预测，分析了在缺乏完整退化轨迹数据的情况下，模型所需的失败示例数量与准确性目标之间的关系，并建立了基本的学习速率和分布无关的泛化界限。研究结果为实践者提供了关于RUL预测所需数据量的原则性指导。"
+    },
+    {
       "id": "arxiv:2607.22987v1",
       "title": "Label-free Industrial Fault Detection via Adversarial Inverse Reinforcement Learning: A System for Run-to-Failure Prognostics",
       "abstract": "Machinery fault detection (MFD) remains heavily reliant on supervised learning, which struggles with the scarcity of fault labels in real-world settings. While reinforcement learning (RL) offers a framework to model the sequential nature of degradation, current ``RL-based'' MFD methods reduce the problem to a static contextual bandit (CB) formulation: by ignoring state transitions and discarding the temporal discount factor, they collapse to standard supervised classification. We propose an adversarial inverse reinforcement learning (AIRL) framework that treats MFD as an offline IRL problem. U",
@@ -3316,6 +3964,91 @@
       "snippet": "In bearing vibration datasets, most samples receive predicted fault probabilities close to 0 or 1, while samples with intermediate (gray-zone) probabilities are rare.",
       "canonical_id": "arxiv:2607.19455",
       "summary": "本文提出并比较了两种方法，生成与用户指定故障概率相匹配的轴承振动信号，以解决轴承振动数据集中中间概率样本稀缺的问题。研究表明，这些边界样本对于维护决策和研究决策边界具有重要意义。"
+    },
+    {
+      "id": "arxiv:2607.18329v1",
+      "title": "Dynamic Loss Balancing for Joint SOH and RUL Prediction of Lithium-Ion Batteries via a Rotary SOH-Injected Prior Battery Transformer",
+      "abstract": "The deployment of reliable lithium-ion battery management systems is crucial for accelerating electrification, yet the joint prognosis of State of Health (SOH) and Remaining Useful Life (RUL) remains severely hindered by task heteroscedasticity. Conventional multi-task learning frameworks fail to balance the bounded, low-variance noise of SOH estimation with the unbounded, nonlinearly expanding uncertainty of long-term RUL predictions. Here, we present the Rotary SOH-Injected Prior Battery Transformer (RoSIP-Batt), a unified co-estimation framework that resolves these optimization conflicts. B",
+      "authors": [
+        "Shuhao Chen",
+        "Tianyu Shi",
+        "Yiwen Huang",
+        "Chengyi Tu"
+      ],
+      "date": "2026-07-19",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2607.18329v1",
+      "pdf": "https://arxiv.org/pdf/2607.18329v1",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "relevance_score": 46,
+      "tags": [
+        "remaining useful life",
+        "state of health",
+        "RUL prediction",
+        "transformer"
+      ],
+      "score_breakdown": {
+        "topic": 38,
+        "time_series": 0,
+        "dataset": 0,
+        "method": 2,
+        "freshness": 3,
+        "source": 3,
+        "negative": 0,
+        "total": 46
+      },
+      "negative_hits": [],
+      "research_question": "core_rul_phm",
+      "recommendation": "精读",
+      "decision_reason": "主题相关 38；方法可借鉴 2；近期 3；命中: remaining useful life, state of health, RUL prediction",
+      "snippet": "The deployment of reliable lithium-ion battery management systems is crucial for accelerating electrification, yet the joint prognosis of State of Health (SOH) and Remaining Useful Life (RUL) remains severely hindered…",
+      "canonical_id": "arxiv:2607.18329",
+      "summary": "本文提出了一种名为Rotary SOH-Injected Prior Battery Transformer（RoSIP-Batt）的统一共估框架，以解决锂离子电池健康状态（SOH）和剩余使用寿命（RUL）预测中的任务异方差问题。研究表明，该方法能够有效平衡SOH估计的低方差噪声与RUL预测的非线性扩展不确定性。"
+    },
+    {
+      "id": "arxiv:2607.18330v1",
+      "title": "Physics-Guided Masked Multi-Task Network for Edge-Friendly Battery Health Diagnostics from Sto-chastically Fragmented Charging Profiles",
+      "abstract": "The deployment of reliable lithium-ion battery management systems is crucial for accelerating electrification, yet the joint prognosis of State of Health (SOH) and Remaining Useful Life (RUL) remains severely hindered by task heteroscedasticity. Conventional multi-task learning frameworks fail to balance the bounded, low-variance noise of SOH estimation with the unbounded, nonlinearly expanding uncertainty of long-term RUL predictions. Here, we present the Rotary SOH-Injected Prior Battery Transformer (RoSIP-Batt), a unified co-estimation framework that resolves these optimization conflicts. B",
+      "authors": [
+        "Shuhao Chen",
+        "Tianyu Shi",
+        "Chengyi Tu"
+      ],
+      "date": "2026-07-19",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2607.18330v1",
+      "pdf": "https://arxiv.org/pdf/2607.18330v1",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "relevance_score": 27,
+      "tags": [
+        "remaining useful life",
+        "state of health",
+        "RUL prediction",
+        "transformer"
+      ],
+      "score_breakdown": {
+        "topic": 20,
+        "time_series": 0,
+        "dataset": 0,
+        "method": 1,
+        "freshness": 3,
+        "source": 3,
+        "negative": 0,
+        "total": 27
+      },
+      "negative_hits": [],
+      "research_question": "core_rul_phm",
+      "recommendation": "精读",
+      "decision_reason": "主题相关 20；方法可借鉴 1；近期 3；命中: remaining useful life, state of health, RUL prediction",
+      "snippet": "The deployment of reliable lithium-ion battery management systems is crucial for accelerating electrification, yet the joint prognosis of State of Health (SOH) and Remaining Useful Life (RUL) remains severely hindered…",
+      "canonical_id": "arxiv:2607.18330",
+      "summary": "本文提出了一种名为RoSIP-Batt的统一共同估计框架，用于解决锂离子电池健康状态（SOH）和剩余使用寿命（RUL）预测中的任务异质性问题。该方法通过物理引导的多任务网络，旨在提高电池健康诊断的可靠性。"
     },
     {
       "id": "arxiv:2607.16969v1",
@@ -3487,6 +4220,47 @@
       "decision_reason": "主题相关 32；数据集相关 5；近期 3；命中: remaining useful life, C-MAPSS, prognostics and health management",
       "snippet": "Large language models (LLMs) and agentic AI systems are increasingly being explored for domain-specific maintenance and prognostics tasks, raising the question of whether they can effectively support prognostics and…",
       "canonical_id": "arxiv:2608.19218"
+    },
+    {
+      "id": "arxiv:2607.24809v1",
+      "title": "Towards Real-World RUL Prediction for Aircraft Compressors Under Variable Conditions with Physics-Guided Domain Adaptation",
+      "abstract": "Remaining useful life prediction for aircraft centrifugal air compressors in real commercial operations poses challenges that controlled benchmark datasets do not expose. In-flight sensor signals superimpose genuine degradation on continuously varying operating conditions, and no channel can be assumed a priori to carry a reliable degradation signature. Moreover, models trained on one subset of a fleet generalize poorly to unseen aircraft and installation positions, a cross-domain problem of underappreciated practical severity. This paper presents a framework combining physics-guided processin",
+      "authors": [
+        "Yang Zhang",
+        "Shashvat Prakash",
+        "Jiong Tang"
+      ],
+      "date": "2026-07-12",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2607.24809v1",
+      "pdf": "https://arxiv.org/pdf/2607.24809v1",
+      "categories": [
+        "eess.SP",
+        "cs.LG"
+      ],
+      "relevance_score": 32,
+      "tags": [
+        "remaining useful life",
+        "RUL prediction",
+        "domain adaptation"
+      ],
+      "score_breakdown": {
+        "topic": 24,
+        "time_series": 0,
+        "dataset": 0,
+        "method": 2,
+        "freshness": 3,
+        "source": 3,
+        "negative": 0,
+        "total": 32
+      },
+      "negative_hits": [],
+      "research_question": "core_rul_phm",
+      "recommendation": "精读",
+      "decision_reason": "主题相关 24；方法可借鉴 2；近期 3；命中: remaining useful life, RUL prediction, domain adaptation",
+      "snippet": "Remaining useful life prediction for aircraft centrifugal air compressors in real commercial operations poses challenges that controlled benchmark datasets do not expose.",
+      "canonical_id": "arxiv:2607.24809",
+      "summary": "本文研究了在变化条件下对航空压缩机剩余使用寿命的预测问题，提出了一种结合物理指导的领域适应方法，以应对实际商业运营中传感器信号与操作条件变化带来的挑战。研究表明，传统模型在不同飞机和安装位置上的泛化能力较差，强调了跨领域问题的重要性。"
     },
     {
       "id": "arxiv:2607.08273v1",
@@ -3668,7 +4442,7 @@
       "categories": [
         "math-ph"
       ],
-      "relevance_score": 24,
+      "relevance_score": 22,
       "tags": [
         "remaining useful life",
         "prognostics and health management"
@@ -3678,15 +4452,15 @@
         "time_series": 0,
         "dataset": 0,
         "method": 0,
-        "freshness": 3,
+        "freshness": 1,
         "source": 3,
         "negative": 0,
-        "total": 24
+        "total": 22
       },
       "negative_hits": [],
       "research_question": "core_rul_phm",
       "recommendation": "精读",
-      "decision_reason": "主题相关 18；近期 3；命中: remaining useful life, prognostics and health management",
+      "decision_reason": "主题相关 18；近期 1；命中: remaining useful life, prognostics and health management",
       "snippet": "Fracture assessment, fatigue evaluation and remaining useful life (RUL) prognosis all take the applied load as their input, and that load frequently acts on surfaces that cannot be instrumented.",
       "canonical_id": "arxiv:2606.29349"
     },
@@ -4321,6 +5095,46 @@
       "summary": "本论文提出了一种新颖的数据预处理方法，旨在通过改善数据质量和时间表示来提升航空发动机剩余使用寿命（RUL）的预测精度。研究表明，该方法在深度学习模型训练前有效增强了RUL预测的性能。"
     },
     {
+      "id": "arxiv:2605.03163v1",
+      "title": "Global and Local Topology-Aware Attention with Persistent Homology and Euler Biases for Time-Series Forecasting",
+      "abstract": "Scientific time series often encode predictive geometric structure, including connectivity, cycles, shell-like geometry, directional changes, and nonlinear neighborhoods, that standard dot-product attention does not explicitly represent. We introduce a topology-aware attention framework that adds such structure to attention logits using persistent homology (H0-H2), anchored Euler characteristic transforms, and kernel-Hilbert channels. A validation-gated local residual captures local topological signals, including a Zeng-style local H0 component, only when held-out validation data support the c",
+      "authors": [
+        "Usef Faghihi",
+        "Amir Saki"
+      ],
+      "date": "2026-05-04",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2605.03163v1",
+      "pdf": "https://arxiv.org/pdf/2605.03163v1",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "relevance_score": 17,
+      "tags": [
+        "IMS bearing",
+        "transformer",
+        "IMS"
+      ],
+      "score_breakdown": {
+        "topic": 0,
+        "time_series": 3,
+        "dataset": 10,
+        "method": 0,
+        "freshness": 1,
+        "source": 3,
+        "negative": 0,
+        "total": 17
+      },
+      "negative_hits": [],
+      "research_question": "dataset_benchmark",
+      "recommendation": "对比实验",
+      "decision_reason": "数据集相关 10；时间序列 3；近期 1；命中: IMS bearing, transformer, IMS",
+      "snippet": "Scientific time series often encode predictive geometric structure, including connectivity, cycles, shell-like geometry, directional changes, and nonlinear neighborhoods, that standard dot-product attention does not…",
+      "canonical_id": "arxiv:2605.03163",
+      "summary": "本论文提出了一种基于拓扑的注意力框架，用于时间序列预测，该框架结合了持久同调、欧拉特征变换和核-希尔伯特通道，以增强标准点积注意力在表示几何结构方面的能力。通过验证门控局部残差，该方法能够捕捉局部拓扑信号，提升预测性能。"
+    },
+    {
       "id": "arxiv:2604.27234v1",
       "title": "Remaining Useful Life Estimation for Turbofan Engines: A Comparative Study of Classical, CNN, and LSTM Approaches",
       "abstract": "Remaining Useful Life (RUL) estimation is a critical component of Prognostics and Health Management (PHM), enabling proactive maintenance scheduling and reducing unplanned failures in industrial equipment. This paper presents a comparative study of machine learning approaches for RUL estimation on the NASA C-MAPSS turbofan engine dataset: classical baselines (Ridge Regression, Polynomial Ridge, and XGBoost), a 1D Convolutional Neural Network (CNN), and a Long Short-Term Memory (LSTM) network. All models are evaluated on the FD001 and FD003 subsets under an identical preprocessing pipeline to e",
@@ -4839,6 +5653,42 @@
       "summary": "本文提出了一种数据分析框架，旨在支持诊断、预测和健康管理。研究通过整合数据分析技术，提升了对系统健康状态的监测和预测能力。"
     },
     {
+      "id": "arxiv:2602.00051v1",
+      "title": "Distributional Reinforcement Learning for Condition-Based Maintenance of Multi-Pump Equipment",
+      "abstract": "Condition-Based Maintenance (CBM) signifies a paradigm shift from reactive to proactive equipment management strategies in modern industrial systems. Conventional time-based maintenance schedules frequently engender superfluous expenditures and unanticipated equipment failures. In contrast, CBM utilizes real-time equipment condition data to enhance maintenance timing and optimize resource allocation. The present paper proposes a novel distributional reinforcement learning approach for multi-equipment CBM using Quantile Regression Deep Q-Networks (QR-DQN) with aging factor integration. The meth",
+      "authors": [
+        "Takato Yasuno"
+      ],
+      "date": "2026-01-19",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2602.00051v1",
+      "pdf": "https://arxiv.org/pdf/2602.00051v1",
+      "categories": [
+        "cs.LG"
+      ],
+      "relevance_score": 14,
+      "tags": [
+        "condition-based maintenance"
+      ],
+      "score_breakdown": {
+        "topic": 10,
+        "time_series": 0,
+        "dataset": 0,
+        "method": 0,
+        "freshness": 1,
+        "source": 3,
+        "negative": 0,
+        "total": 14
+      },
+      "negative_hits": [],
+      "research_question": "related",
+      "recommendation": "快读",
+      "decision_reason": "主题相关 10；近期 1；命中: condition-based maintenance",
+      "snippet": "Condition-Based Maintenance (CBM) signifies a paradigm shift from reactive to proactive equipment management strategies in modern industrial systems.",
+      "canonical_id": "arxiv:2602.00051",
+      "summary": "本文提出了一种基于分布式强化学习的多泵设备状态监测维护方法，采用量化回归深度Q网络（QR-DQN）并结合老化因素，以优化维护时机和资源配置。研究旨在通过实时设备状态数据提升维护效率，减少不必要的支出和设备故障。"
+    },
+    {
       "id": "arxiv:2601.11415v2",
       "title": "Auditing Frozen-Encoder Anomaly Detection Across Mechanical Systems: Representation Provenance, Calibration, and Protocol Effects",
       "abstract": "This version reports a reproducibility audit of the frozen-encoder experiments presented in version 1. The numerical discrimination results are reproducible from the preserved artifacts, but their original attribution to interferometric pretraining is not supported. The released checkpoint contains a nested model state that loads without missing parameters, whereas loading the outer checkpoint dictionary leaves almost the entire EfficientNet-B0 feature stack uninitialized. Preserved embeddings labelled as interferometric have norms of order $10^{-12}$, matching freshly initialized EfficientNet",
@@ -5311,6 +6161,45 @@
       "summary": "本文研究了能源和电力系统中的预测与健康管理，探讨了相关方法和技术，以提高系统的可靠性和效率。通过分析不同的预测模型和健康管理策略，论文提出了优化能源系统运行的建议。"
     },
     {
+      "id": "s2:e4628d0f459ef1d29732",
+      "title": "PHM–GPT: A Large Language Model for Prognostics and Health Management",
+      "abstract": "",
+      "authors": [
+        "Jia-Xin Ren",
+        "Xue Liu",
+        "Tian-Le Wang",
+        "Zhi-Bin Zhao",
+        "Xue-Feng Chen"
+      ],
+      "date": "2025-11-01",
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/e4628d0f459ef1d29732337213592751d798b824",
+      "pdf": "",
+      "venue": "Engineering",
+      "citations": 30,
+      "doi": "10.1016/j.eng.2025.11.001",
+      "relevance_score": 23,
+      "tags": [
+        "prognostics and health management"
+      ],
+      "score_breakdown": {
+        "topic": 20,
+        "time_series": 0,
+        "dataset": 0,
+        "method": 0,
+        "freshness": 1,
+        "source": 2,
+        "negative": 0,
+        "total": 23
+      },
+      "negative_hits": [],
+      "research_question": "core_rul_phm",
+      "recommendation": "精读",
+      "decision_reason": "主题相关 20；近期 1；命中: prognostics and health management",
+      "snippet": "",
+      "canonical_id": "doi:10.1016/j.eng.2025.11.001"
+    },
+    {
       "id": "doi:10.36001/phmconf.2025.v17i1.4425",
       "title": "Event-Based Data in Prognostics and Health Management",
       "abstract": "In the modern industrial context, Prognostics and Health Management (PHM) systems based on data-driven approaches have been widely and effectively developed to reduce maintenance costs. However, continuous data requires large memory capacity and high costs. Therefore, in recent years, the use of event-based data for PHM models has become prominent and increasingly attracts attention due to its cost-efficiency and effectiveness. This surge in data availability has opened new avenues for developing data-driven methods that leverage event patterns to enhance diagnostic, prognostic, and predictive",
@@ -5346,6 +6235,46 @@
       "snippet": "In the modern industrial context, Prognostics and Health Management (PHM) systems based on data-driven approaches have been widely and effectively developed to reduce maintenance costs.",
       "canonical_id": "title:eventbaseddatainprognosticsandhealthmanagement",
       "summary": "本文探讨了基于事件数据的预测与健康管理（PHM）系统，指出相较于传统的连续数据，事件数据在降低维护成本方面具有更高的性价比和有效性。研究表明，利用事件模式可以提升诊断、预测和预警的能力。"
+    },
+    {
+      "id": "arxiv:2510.15075v1",
+      "title": "Physics-informed data-driven machine health monitoring for two-photon lithography",
+      "abstract": "Two-photon lithography (TPL) is a sophisticated additive manufacturing technology for creating three-dimensional (3D) micro- and nano-structures. Maintaining the health of TPL systems is critical for ensuring consistent fabrication quality. Current maintenance practices often rely on experience rather than informed monitoring of machine health, resulting in either untimely maintenance that causes machine downtime and poor-quality fabrication, or unnecessary maintenance that leads to inefficiencies and avoidable downtime. To address this gap, this paper presents three methods for accurate and t",
+      "authors": [
+        "Sixian Jia",
+        "Zhiqiao Dong",
+        "Chenhui Shao"
+      ],
+      "date": "2025-10-16",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2510.15075v1",
+      "pdf": "https://arxiv.org/pdf/2510.15075v1",
+      "categories": [
+        "cs.LG",
+        "stat.ML"
+      ],
+      "relevance_score": 17,
+      "tags": [
+        "condition-based maintenance",
+        "physics-informed"
+      ],
+      "score_breakdown": {
+        "topic": 11,
+        "time_series": 0,
+        "dataset": 0,
+        "method": 2,
+        "freshness": 1,
+        "source": 3,
+        "negative": 0,
+        "total": 17
+      },
+      "negative_hits": [],
+      "research_question": "method_transfer",
+      "recommendation": "方法借鉴",
+      "decision_reason": "主题相关 11；方法可借鉴 2；近期 1；命中: condition-based maintenance, physics-informed",
+      "snippet": "Two-photon lithography (TPL) is a sophisticated additive manufacturing technology for creating three-dimensional (3D) micro- and nano-structures.",
+      "canonical_id": "arxiv:2510.15075",
+      "summary": "本文提出了三种基于物理信息的数据驱动方法，用于监测双光子光刻（TPL）系统的健康状态，以提高维护的准确性和效率，从而确保一致的制造质量。研究旨在解决当前维护实践中依赖经验而导致的维护不当问题。"
     },
     {
       "id": "arxiv:2510.17846v1",
@@ -5469,6 +6398,46 @@
       "summary": "本文提出了PDMBench，一个标准化和可扩展的平台，用于在多模态时间序列数据上探索和评估机器学习模型，以解决预测性维护研究中的数据碎片化、评估协议不一致和预处理管道不兼容等问题。PDMBench整合了14个精心挑选的数据集，涵盖了轴承、电动机、齿轮箱和多组件系统，反映了现实世界中的复杂性。"
     },
     {
+      "id": "arxiv:2509.13924v1",
+      "title": "Double Slit Experiment from Nano to Femto Scale",
+      "abstract": "The evolution of light theories began with Isaac Newton's corpuscular model, which explained reflection and refraction but could not account for diffraction and interference. In contrast, Christiaan Huygens proposed a wave theory, explaining light's behavior through an ether-based medium, supported by his principle that each point in a wavefront acts as a secondary source. This idea was experimentally supported in the early nineteenth century when Thomas Young's double-slit experiment revealed an interference pattern, affirming light's wave nature. Later, James Clerk Maxwell unified electricit",
+      "authors": [
+        "Arvind Khuntia",
+        "Raghunath Sahoo"
+      ],
+      "date": "2025-09-17",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2509.13924v1",
+      "pdf": "https://arxiv.org/pdf/2509.13924v1",
+      "categories": [
+        "physics.ed-ph",
+        "hep-ex",
+        "hep-ph",
+        "nucl-ex"
+      ],
+      "relevance_score": 14,
+      "tags": [
+        "FEMTO"
+      ],
+      "score_breakdown": {
+        "topic": 0,
+        "time_series": 0,
+        "dataset": 10,
+        "method": 0,
+        "freshness": 1,
+        "source": 3,
+        "negative": 0,
+        "total": 14
+      },
+      "negative_hits": [],
+      "research_question": "dataset_benchmark",
+      "recommendation": "对比实验",
+      "decision_reason": "数据集相关 10；近期 1；命中: FEMTO",
+      "snippet": "The evolution of light theories began with Isaac Newton's corpuscular model, which explained reflection and refraction but could not account for diffraction and interference.",
+      "canonical_id": "arxiv:2509.13924",
+      "summary": "本文探讨了光的双缝实验在纳米到飞秒尺度上的演变，回顾了从牛顿的粒子模型到惠更斯的波动理论的发展，并强调了这一实验如何支持光的波动特性。研究表明，光的行为在不同尺度下仍然遵循波动理论的基本原则。"
+    },
+    {
       "id": "doi:10.2118/227253-ms",
       "title": "Remaining Useful Life Prognosis with Applications",
       "abstract": "Abstract\n               Remaining Useful Life (RUL) prediction is central to maintenance planning in the manufacturing sector. It refers to the study of when some specified equipment or system is likely to fail, based on its current operating characteristics and therefore allows engineers to schedule maintenance, avoid unplanned disruptions and streamline operations, thereby reducing costs and enhancing efficiency. In this paper, we present several data-driven applications for system health monitoring with a focus on oilfield applications, such as artificial lift systems.\n               A holi",
@@ -5504,6 +6473,46 @@
       "snippet": "Abstract\n               Remaining Useful Life (RUL) prediction is central to maintenance planning in the manufacturing sector.",
       "canonical_id": "title:remainingusefullifeprognosiswithapplications",
       "summary": "本论文研究了剩余使用寿命（RUL）预测在制造业维护规划中的应用，特别关注油田设备（如人工举升系统）的健康监测。通过数据驱动的方法，论文探讨了如何基于当前操作特征预测设备故障，从而优化维护调度、减少意外中断和降低成本。"
+    },
+    {
+      "id": "s2:f849cdf23dc446c26759",
+      "title": "Advances in prognostics and health management of light emitting diodes: A comprehensive review",
+      "abstract": "\n Energy efficiency, longevity, and environmental benefits have made Light Emitting Diodes (LEDs) indispensable in modern lighting and display applications. However, degradation mechanisms influenced by thermal stress, electrical overstress, and environmental conditions mean that their reliability remains a significant challenge. Prognostics and Health Management (PHM) has emerged as a promising approach for monitoring and predicting LED failures, enabling predictive maintenance whilst optimising operational efficiency. This review comprehensively explores PHM methodologies for LEDs, encompass",
+      "authors": [
+        "Salman Khalid",
+        "Jin-Woo Song",
+        "Muhammad Haris Yazdani",
+        "Muhammad Umar Elahi",
+        "Soonbong Park"
+      ],
+      "date": "2025-09-04",
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/f849cdf23dc446c26759be598aa5dfbf017a68ab",
+      "pdf": "",
+      "venue": "Journal of Computational Design and Engineering",
+      "citations": 6,
+      "doi": "10.1093/jcde/qwaf090",
+      "relevance_score": 21,
+      "tags": [
+        "predictive maintenance",
+        "prognostics and health management"
+      ],
+      "score_breakdown": {
+        "topic": 18,
+        "time_series": 0,
+        "dataset": 0,
+        "method": 0,
+        "freshness": 1,
+        "source": 2,
+        "negative": 0,
+        "total": 21
+      },
+      "negative_hits": [],
+      "research_question": "core_rul_phm",
+      "recommendation": "精读",
+      "decision_reason": "主题相关 18；近期 1；命中: predictive maintenance, prognostics and health management",
+      "snippet": "Prognostics and Health Management (PHM) has emerged as a promising approach for monitoring and predicting LED failures, enabling predictive maintenance whilst optimising operational efficiency.",
+      "canonical_id": "doi:10.1093/jcde/qwaf090"
     },
     {
       "id": "doi:10.1109/eites66543.2025.00013",
@@ -5620,6 +6629,45 @@
       "summary": "本文提出了一种基于AdaBoost算法的剩余使用寿命（RUL）预测方法，该方法通过迭代提升预测准确性，能够处理二分类和多分类问题，以区分不同的退化阶段，从而提供更细致的组件健康状态洞察。"
     },
     {
+      "id": "s2:bc45e9783b6515d4a8e6",
+      "title": "An outline of Prognostics and health management Large Model: Concepts, Paradigms, and challenges",
+      "abstract": "",
+      "authors": [
+        "Lai-Fa Tao",
+        "Shangyu Li",
+        "Hai-Fei Liu",
+        "Qi-Xuan Huang",
+        "Liang Ma"
+      ],
+      "date": "2025-06-01",
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/bc45e9783b6515d4a8e6c795e12b2c87ea4637d5",
+      "pdf": "",
+      "venue": "Mechanical systems and signal processing",
+      "citations": 34,
+      "doi": "10.1016/j.ymssp.2025.112683",
+      "relevance_score": 13,
+      "tags": [
+        "prognostics and health management"
+      ],
+      "score_breakdown": {
+        "topic": 10,
+        "time_series": 0,
+        "dataset": 0,
+        "method": 0,
+        "freshness": 1,
+        "source": 2,
+        "negative": 0,
+        "total": 13
+      },
+      "negative_hits": [],
+      "research_question": "related",
+      "recommendation": "快读",
+      "decision_reason": "主题相关 10；近期 1；命中: prognostics and health management",
+      "snippet": "",
+      "canonical_id": "doi:10.1016/j.ymssp.2025.112683"
+    },
+    {
       "id": "arxiv:2506.00499v1",
       "title": "Federated learning framework for collaborative remaining useful life prognostics: an aircraft engine case study",
       "abstract": "Complex systems such as aircraft engines are continuously monitored by sensors. In predictive aircraft maintenance, the collected sensor measurements are used to estimate the health condition and the Remaining Useful Life (RUL) of such systems. However, a major challenge when developing prognostics is the limited number of run-to-failure data samples. This challenge could be overcome if multiple airlines would share their run-to-failure data samples such that sufficient learning can be achieved. Due to privacy concerns, however, airlines are reluctant to share their data in a centralized setti",
@@ -5666,6 +6714,45 @@
       "summary": "本文提出了一种联邦学习框架，用于航空发动机的剩余使用寿命预测，旨在解决多家航空公司因隐私问题而不愿共享运行至故障数据样本的挑战。通过该框架，能够在保护数据隐私的前提下，实现有效的健康状态评估和剩余使用寿命预测。"
     },
     {
+      "id": "s2:adcfc7705ffa6da21e2b",
+      "title": "A Systematic Review of Prognostics and Health Management in Mobility Batteries",
+      "abstract": "",
+      "authors": [
+        "Prashant Kumar",
+        "M. Tanveer",
+        "Kyutae Park",
+        "Izaz Raouf",
+        "H. Kim"
+      ],
+      "date": "2025-05-22",
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/adcfc7705ffa6da21e2ba5eb917ae33a876e11dc",
+      "pdf": "",
+      "venue": "International Journal of Precision Engineering and Manufacturing - Green Technology",
+      "citations": 12,
+      "doi": "10.1007/s40684-025-00751-y",
+      "relevance_score": 13,
+      "tags": [
+        "prognostics and health management"
+      ],
+      "score_breakdown": {
+        "topic": 10,
+        "time_series": 0,
+        "dataset": 0,
+        "method": 0,
+        "freshness": 1,
+        "source": 2,
+        "negative": 0,
+        "total": 13
+      },
+      "negative_hits": [],
+      "research_question": "related",
+      "recommendation": "快读",
+      "decision_reason": "主题相关 10；近期 1；命中: prognostics and health management",
+      "snippet": "",
+      "canonical_id": "doi:10.1007/s40684-025-00751-y"
+    },
+    {
       "id": "arxiv:2505.14897v1",
       "title": "Multi-Channel Swin Transformer Framework for Bearing Remaining Useful Life Prediction",
       "abstract": "Precise estimation of the Remaining Useful Life (RUL) of rolling bearings is an important consideration to avoid unexpected failures, reduce downtime, and promote safety and efficiency in industrial systems. Complications in degradation trends, noise presence, and the necessity to detect faults in advance make estimation of RUL a challenging task. This paper introduces a novel framework that combines wavelet-based denoising method, Wavelet Packet Decomposition (WPD), and a customized multi-channel Swin Transformer model (MCSFormer) to address these problems. With attention mechanisms incorpora",
@@ -5709,6 +6796,45 @@
       "summary": "本文提出了一种结合小波包分解和定制多通道Swin Transformer模型的框架，用于精确预测滚动轴承的剩余使用寿命（RUL），旨在解决降解趋势复杂、噪声干扰及提前检测故障等挑战。研究表明，该方法能够有效提高RUL的预测精度。"
     },
     {
+      "id": "s2:3a7ccd03c1815b735a80",
+      "title": "Big data-driven prognostics and health management of lithium-ion batteries:A review",
+      "abstract": "",
+      "authors": [
+        "Kui Chen",
+        "Yang Luo",
+        "Zhou Long",
+        "Yang Li",
+        "Guang-Bo Nie"
+      ],
+      "date": "2025-05-01",
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/3a7ccd03c1815b735a803f2c7d66217218ffccc9",
+      "pdf": "",
+      "venue": "Renewable & Sustainable Energy Reviews",
+      "citations": 64,
+      "doi": "10.1016/j.rser.2025.115522",
+      "relevance_score": 13,
+      "tags": [
+        "prognostics and health management"
+      ],
+      "score_breakdown": {
+        "topic": 10,
+        "time_series": 0,
+        "dataset": 0,
+        "method": 0,
+        "freshness": 1,
+        "source": 2,
+        "negative": 0,
+        "total": 13
+      },
+      "negative_hits": [],
+      "research_question": "related",
+      "recommendation": "快读",
+      "decision_reason": "主题相关 10；近期 1；命中: prognostics and health management",
+      "snippet": "",
+      "canonical_id": "doi:10.1016/j.rser.2025.115522"
+    },
+    {
       "id": "arxiv:2504.20756v2",
       "title": "Graph-Based Fault Diagnosis for Rotating Machinery: Adaptive Segmentation and Structural Feature Integration",
       "abstract": "This paper proposes a novel graph-based framework for robust and interpretable multiclass fault diagnosis in rotating machinery. The method integrates entropy-optimized signal segmentation, time-frequency feature extraction, and graph-theoretic modeling to transform vibration signals into structured representations suitable for classification. Graph metrics, such as average shortest path length, modularity, and spectral gap, are computed and combined with local features to capture global and segment-level fault characteristics. The proposed method achieves high diagnostic accuracy when evaluat",
@@ -5744,6 +6870,89 @@
       "snippet": "This paper proposes a novel graph-based framework for robust and interpretable multiclass fault diagnosis in rotating machinery.",
       "canonical_id": "arxiv:2504.20756",
       "summary": "本文提出了一种基于图的框架，用于旋转机械的多类别故障诊断，结合了优化的信号分割、时频特征提取和图论建模，将振动信号转化为适合分类的结构化表示。该方法通过计算图度量与局部特征相结合，能够有效捕捉故障特征，并在诊断准确性上表现良好。"
+    },
+    {
+      "id": "s2:60c18693b26f496473ea",
+      "title": "Bearing prognostics and health management based on hybrid physical mechanism and data models: a systematic review",
+      "abstract": "Traditional physical models face significant challenges in parameter determination and adapting to complex systems, whereas data-driven models are constrained by data quality and quantity, making them susceptible to overfitting or underfitting problems. These limitations lead to deficiencies in robustness, physical interpretability, and generalization capabilities of existing models. In recent years, the fusion of physical mechanism-based and data-driven approaches has effectively addressed the shortcomings of both types of models, attracting widespread attention. However, there is no systemat",
+      "authors": [
+        "Shuo Wang",
+        "Liang Yan",
+        "Shi-Chang Du",
+        "Shan-Shan Li",
+        "Xian-Min Chen"
+      ],
+      "date": "2025-04-15",
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/60c18693b26f496473ea21d99da8a801e4874f51",
+      "pdf": "",
+      "venue": "Measurement science and technology",
+      "citations": 93,
+      "doi": "10.1088/1361-6501/adcce4",
+      "relevance_score": 21,
+      "tags": [
+        "remaining useful life",
+        "prognostics and health management",
+        "condition monitoring"
+      ],
+      "score_breakdown": {
+        "topic": 18,
+        "time_series": 0,
+        "dataset": 0,
+        "method": 0,
+        "freshness": 1,
+        "source": 2,
+        "negative": 0,
+        "total": 21
+      },
+      "negative_hits": [],
+      "research_question": "core_rul_phm",
+      "recommendation": "精读",
+      "decision_reason": "主题相关 18；近期 1；命中: remaining useful life, prognostics and health management, condition monitoring",
+      "snippet": "Traditional physical models face significant challenges in parameter determination and adapting to complex systems, whereas data-driven models are constrained by data quality and quantity, making them susceptible to…",
+      "canonical_id": "doi:10.1088/1361-6501/adcce4"
+    },
+    {
+      "id": "arxiv:2504.03229v1",
+      "title": "A Robust Method for Fault Detection and Severity Estimation in Mechanical Vibration Data",
+      "abstract": "This paper proposes a robust method for fault detection and severity estimation in multivariate time-series data to enhance predictive maintenance of mechanical systems. We use the Temporal Graph Convolutional Network (T-GCN) model to capture both spatial and temporal dependencies among variables. This enables accurate future state predictions under varying operational conditions. To address the challenge of fluctuating anomaly scores that reduce fault severity estimation accuracy, we introduce a novel fault severity index based on the mean and standard deviation of anomaly scores. This genera",
+      "authors": [
+        "Youngjae Jeon",
+        "Eunho Heo",
+        "Jinmo Lee",
+        "Taewon Uhm",
+        "Dongjin Lee"
+      ],
+      "date": "2025-04-04",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2504.03229v1",
+      "pdf": "https://arxiv.org/pdf/2504.03229v1",
+      "categories": [
+        "eess.SY"
+      ],
+      "relevance_score": 18,
+      "tags": [
+        "predictive maintenance",
+        "IMS bearing",
+        "IMS"
+      ],
+      "score_breakdown": {
+        "topic": 4,
+        "time_series": 0,
+        "dataset": 10,
+        "method": 0,
+        "freshness": 1,
+        "source": 3,
+        "negative": 0,
+        "total": 18
+      },
+      "negative_hits": [],
+      "research_question": "dataset_benchmark",
+      "recommendation": "对比实验",
+      "decision_reason": "主题相关 4；数据集相关 10；近期 1；命中: predictive maintenance, IMS bearing, IMS",
+      "snippet": "This paper proposes a robust method for fault detection and severity estimation in multivariate time-series data to enhance predictive maintenance of mechanical systems.",
+      "canonical_id": "arxiv:2504.03229",
+      "summary": "本文提出了一种针对机械振动数据的故障检测和严重性估计的稳健方法，采用时间图卷积网络（T-GCN）模型捕捉变量之间的时空依赖关系，并引入基于异常分数均值和标准差的新型故障严重性指数，以提高预测维护的准确性。"
     },
     {
       "id": "arxiv:2503.17686v1",
@@ -5910,6 +7119,199 @@
       "summary": "本论文提出了一种基于约束引导的深度学习框架，用于在轴承预测和健康管理中开发物理一致的健康指标。通过将领域知识融入深度学习，论文确保了健康指标的单调性、输出值的界限以及信号能量趋势与健康指标估计之间的一致性。"
     },
     {
+      "id": "s2:7db61c2f260e8adaa5b0",
+      "title": "Prognostics and health management (PHM) of proton exchange membrane water electrolyzers: A review-based guideline",
+      "abstract": "To meet greenhouse gas neutrality goals by 2050, the demand for green hydrogen from water electrolysis is rising. Proton exchange membrane water electrolysis (PEMWE) offers high efficiency and operational flexibility for producing green hydrogen. However, the increasing number of PEMWE plants highlights the need for effective prognostic and health management (PHM) to ensure safety, extended lifetimes and reduction of operational costs. This publication addresses this need by first conducting a systematic review of existing degradation models for PEMWE components, cells, and stacks. The used me",
+      "authors": [
+        "Felix Dittmar",
+        "Harshal Agarwal",
+        "J. Tübke"
+      ],
+      "date": "2025-03-01",
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/7db61c2f260e8adaa5b0f249cacb9921eb60cef9",
+      "pdf": "",
+      "venue": "International journal of hydrogen energy",
+      "citations": 24,
+      "doi": "10.1016/j.ijhydene.2025.01.443",
+      "relevance_score": 23,
+      "tags": [
+        "prognostics and health management"
+      ],
+      "score_breakdown": {
+        "topic": 20,
+        "time_series": 0,
+        "dataset": 0,
+        "method": 0,
+        "freshness": 1,
+        "source": 2,
+        "negative": 0,
+        "total": 23
+      },
+      "negative_hits": [],
+      "research_question": "core_rul_phm",
+      "recommendation": "精读",
+      "decision_reason": "主题相关 20；近期 1；命中: prognostics and health management",
+      "snippet": "To meet greenhouse gas neutrality goals by 2050, the demand for green hydrogen from water electrolysis is rising.",
+      "canonical_id": "doi:10.1016/j.ijhydene.2025.01.443"
+    },
+    {
+      "id": "s2:5fb91c65c5d136c95173",
+      "title": "A review of prognostics and health management techniques in wind energy",
+      "abstract": "",
+      "authors": [
+        "Jokin Cuesta",
+        "Urko Leturiondo",
+        "Y. Vidal",
+        "F. Pozo"
+      ],
+      "date": "2025-03-01",
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/5fb91c65c5d136c9517311e03991daaaae4d63e4",
+      "pdf": "",
+      "venue": "Reliability Engineering & System Safety",
+      "citations": 60,
+      "doi": "10.1016/j.ress.2025.111004",
+      "relevance_score": 13,
+      "tags": [
+        "prognostics and health management"
+      ],
+      "score_breakdown": {
+        "topic": 10,
+        "time_series": 0,
+        "dataset": 0,
+        "method": 0,
+        "freshness": 1,
+        "source": 2,
+        "negative": 0,
+        "total": 13
+      },
+      "negative_hits": [],
+      "research_question": "related",
+      "recommendation": "快读",
+      "decision_reason": "主题相关 10；近期 1；命中: prognostics and health management",
+      "snippet": "",
+      "canonical_id": "doi:10.1016/j.ress.2025.111004"
+    },
+    {
+      "id": "s2:00ef6792be73788789b8",
+      "title": "Recent Advances in Artificial Intelligence-Driven Prognostics and Health Management of Mobility Batteries",
+      "abstract": "",
+      "authors": [
+        "Prashant Kumar",
+        "H. Kim",
+        "Sungjun Kim",
+        "Hyun-Seok Kim",
+        "Janghyuk Moon"
+      ],
+      "date": "2025-03-01",
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/00ef6792be73788789b81c3aa8b430fc71277bca",
+      "pdf": "",
+      "venue": "Multiscale Science and Engineering",
+      "citations": 11,
+      "doi": "10.1007/s42493-025-00126-0",
+      "relevance_score": 13,
+      "tags": [
+        "prognostics and health management"
+      ],
+      "score_breakdown": {
+        "topic": 10,
+        "time_series": 0,
+        "dataset": 0,
+        "method": 0,
+        "freshness": 1,
+        "source": 2,
+        "negative": 0,
+        "total": 13
+      },
+      "negative_hits": [],
+      "research_question": "related",
+      "recommendation": "快读",
+      "decision_reason": "主题相关 10；近期 1；命中: prognostics and health management",
+      "snippet": "",
+      "canonical_id": "doi:10.1007/s42493-025-00126-0"
+    },
+    {
+      "id": "arxiv:2504.03649v1",
+      "title": "Diagnostic Method for Hydropower Plant Condition-based Maintenance combining Autoencoder with Clustering Algorithms",
+      "abstract": "The French company EDF uses supervisory control and data acquisition systems in conjunction with a data management platform to monitor hydropower plant, allowing engineers and technicians to analyse the time-series collected. Depending on the strategic importance of the monitored hydropower plant, the number of time-series collected can vary greatly making it difficult to generate valuable information from the extracted data. In an attempt to provide an answer to this particular problem, a condition detection and diagnosis method combining clustering algorithms and autoencoder neural networks ",
+      "authors": [
+        "Samy Jad",
+        "Xavier Desforges",
+        "Pierre-Yves Villard",
+        "Christian Caussidéry",
+        "Kamal Medjaher"
+      ],
+      "date": "2025-02-24",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2504.03649v1",
+      "pdf": "https://arxiv.org/pdf/2504.03649v1",
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.NE"
+      ],
+      "relevance_score": 14,
+      "tags": [
+        "condition-based maintenance"
+      ],
+      "score_breakdown": {
+        "topic": 10,
+        "time_series": 0,
+        "dataset": 0,
+        "method": 0,
+        "freshness": 1,
+        "source": 3,
+        "negative": 0,
+        "total": 14
+      },
+      "negative_hits": [],
+      "research_question": "related",
+      "recommendation": "快读",
+      "decision_reason": "主题相关 10；近期 1；命中: condition-based maintenance",
+      "snippet": "The French company EDF uses supervisory control and data acquisition systems in conjunction with a data management platform to monitor hydropower plant, allowing engineers and technicians to analyse the time-series…",
+      "canonical_id": "arxiv:2504.03649",
+      "summary": "本文提出了一种结合聚类算法和自编码器神经网络的水电站状态检测与诊断方法，以解决从监测数据中提取有价值信息的难题。该方法旨在提高对不同重要性水电站的监测效率和数据分析能力。"
+    },
+    {
+      "id": "s2:bc71969d66de108862da",
+      "title": "Power Transformer Prognostics and Health Management Using Machine Learning: A Review and Future Directions",
+      "abstract": "Power transformers (PTs) play a vital role in the electrical power system. Assessing their health to predict their remaining useful life is essential to optimise maintenance. Scheduling the right maintenance for the right equipment at the right time is the ultimate goal of any power system utility. Optimal maintenance has a number of benefits: human and social, by limiting sudden service interruptions, and economic, due to the direct and indirect costs of unscheduled downtime. PT now produces large amounts of easily accessible data due to the increasing use of IoT, sensors, and connectivity be",
+      "authors": [
+        "R. Zemouri"
+      ],
+      "date": "2025-02-07",
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/bc71969d66de108862da6f5240af76f1f1e3b015",
+      "pdf": "",
+      "venue": "Machines",
+      "citations": 51,
+      "doi": "10.3390/machines13020125",
+      "relevance_score": 19,
+      "tags": [
+        "remaining useful life",
+        "prognostics and health management",
+        "transformer"
+      ],
+      "score_breakdown": {
+        "topic": 14,
+        "time_series": 0,
+        "dataset": 0,
+        "method": 2,
+        "freshness": 1,
+        "source": 2,
+        "negative": 0,
+        "total": 19
+      },
+      "negative_hits": [],
+      "research_question": "core_rul_phm",
+      "recommendation": "精读",
+      "decision_reason": "主题相关 14；方法可借鉴 2；近期 1；命中: remaining useful life, prognostics and health management, transformer",
+      "snippet": "Power transformers (PTs) play a vital role in the electrical power system.",
+      "canonical_id": "doi:10.3390/machines13020125"
+    },
+    {
       "id": "doi:10.1109/rams48127.2025.10935143",
       "title": "Transductive Transfer Learning Features for Prognostics and Health Management",
       "abstract": "",
@@ -5946,6 +7348,45 @@
       "snippet": "",
       "canonical_id": "title:transductivetransferlearningfeaturesforprognosticsandhealthmanagement",
       "summary": "本论文研究了用于预测和健康管理的传导性迁移学习特征，提出了一种新的方法来提高在不同但相关任务之间的知识转移。通过实验验证，该方法在多种应用场景中表现出较好的性能。"
+    },
+    {
+      "id": "s2:b246ef26b6fdd471aab1",
+      "title": "Knowledge Driven Machine Learning Towards Interpretable Intelligent Prognostics and Health Management: Review and Case Study",
+      "abstract": "Despite significant progress in the Prognostics and Health Management (PHM) domain using pattern learning systems from data, machine learning (ML) still faces challenges related to limited generalization and weak interpretability. A promising approach to overcoming these challenges is to embed domain knowledge into the ML pipeline, enhancing the model with additional pattern information. In this paper, we review the latest developments in PHM, encapsulated under the concept of Knowledge Driven Machine Learning (KDML). We propose a hierarchical framework to define KDML in PHM, which includes sc",
+      "authors": [
+        "Ru-Qiang Yan",
+        "Zheng Zhou",
+        "Zuo-Gang Shang",
+        "Zhi-Ying Wang",
+        "Chen-Ye Hu"
+      ],
+      "date": "2025-01-17",
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/b246ef26b6fdd471aab1cd2f26a190e672c0f7dd",
+      "pdf": "",
+      "venue": "Chinese Journal of Mechanical Engineering",
+      "citations": 50,
+      "doi": "10.1186/s10033-024-01173-8",
+      "relevance_score": 17,
+      "tags": [
+        "prognostics and health management"
+      ],
+      "score_breakdown": {
+        "topic": 14,
+        "time_series": 0,
+        "dataset": 0,
+        "method": 0,
+        "freshness": 1,
+        "source": 2,
+        "negative": 0,
+        "total": 17
+      },
+      "negative_hits": [],
+      "research_question": "related",
+      "recommendation": "快读",
+      "decision_reason": "主题相关 14；近期 1；命中: prognostics and health management",
+      "snippet": "Despite significant progress in the Prognostics and Health Management (PHM) domain using pattern learning systems from data, machine learning (ML) still faces challenges related to limited generalization and weak…",
+      "canonical_id": "doi:10.1186/s10033-024-01173-8"
     },
     {
       "id": "doi:10.1201/9781003188377-32",
@@ -6018,6 +7459,44 @@
       "snippet": "",
       "canonical_id": "title:rulpredictionwithdegradationshockdependency",
       "summary": "本论文研究了在考虑退化与冲击依赖关系的情况下，剩余使用寿命（RUL）预测的方法。通过建立模型，分析了退化过程与外部冲击对设备寿命的影响，提出了相应的预测策略。"
+    },
+    {
+      "id": "s2:77305682fddffaab3ef0",
+      "title": "Machine Learning in Prognostics and Health Management of Cyber-Physical Systems: A Review",
+      "abstract": "The digital transformation of industries within the framework of Industry 4.0 has accelerated the adoption of Cyber-Physical Systems (CPS), which integrate physical processes with computational and communication technologies. While these systems offer numerous advantages in monitoring and control, their complexity creates challenges in ensuring reliability and resilience. To address these challenges, Prognostics and Health Management (PHM) frameworks use modern sensor technologies and machine learning (ML) to anticipate faults, extend asset life, and improve operational efficiency. This paper ",
+      "authors": [
+        "Pooya Sajjadi",
+        "F. Dinmohammadi",
+        "M. Shafiee"
+      ],
+      "date": "2025-01-01",
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/77305682fddffaab3ef02313b970583cb7402822",
+      "pdf": "",
+      "venue": "IEEE Access",
+      "citations": 19,
+      "doi": "10.1109/ACCESS.2025.3605553",
+      "relevance_score": 17,
+      "tags": [
+        "prognostics and health management",
+        "transformer"
+      ],
+      "score_breakdown": {
+        "topic": 14,
+        "time_series": 0,
+        "dataset": 0,
+        "method": 0,
+        "freshness": 1,
+        "source": 2,
+        "negative": 0,
+        "total": 17
+      },
+      "negative_hits": [],
+      "research_question": "related",
+      "recommendation": "快读",
+      "decision_reason": "主题相关 14；近期 1；命中: prognostics and health management, transformer",
+      "snippet": "To address these challenges, Prognostics and Health Management (PHM) frameworks use modern sensor technologies and machine learning (ML) to anticipate faults, extend asset life, and improve operational efficiency.",
+      "canonical_id": "doi:10.1109/access.2025.3605553"
     },
     {
       "id": "doi:10.37648/ijrst.v15i04.001",
@@ -6384,6 +7863,85 @@
       "summary": "本文探讨了在工业4.0时代，人工智能与电池预测与健康管理的结合如何应对电池系统复杂性带来的挑战。通过利用大数据分析、云计算、物联网和深度学习等技术，AI为电池系统提供了基于数据的有效解决方案。"
     },
     {
+      "id": "s2:122fd13b4b7ec10671c3",
+      "title": "Small data challenges for intelligent prognostics and health management: a review",
+      "abstract": "Prognostics and health management (PHM) is critical for enhancing equipment reliability and reducing maintenance costs, and research on intelligent PHM has made significant progress driven by big data and deep learning techniques in recent years. However, complex working conditions and high-cost data collection inherent in real-world scenarios pose small-data challenges for the application of these methods. Given the urgent need for data-efficient PHM techniques in academia and industry, this paper aims to explore the fundamental concepts, ongoing research, and future trajectories of small dat",
+      "authors": [
+        "Chuan-Jiang Li",
+        "Shaobo Li",
+        "Yixiong Feng",
+        "K. Gryllias",
+        "Fengshou Gu"
+      ],
+      "date": "2024-07-23",
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/122fd13b4b7ec10671c317f05ab87ec5f125df73",
+      "pdf": "",
+      "venue": "Artificial Intelligence Review",
+      "citations": 170,
+      "doi": "10.1007/s10462-024-10820-4",
+      "relevance_score": 16,
+      "tags": [
+        "prognostics and health management",
+        "transfer learning"
+      ],
+      "score_breakdown": {
+        "topic": 14,
+        "time_series": 0,
+        "dataset": 0,
+        "method": 0,
+        "freshness": 0,
+        "source": 2,
+        "negative": 0,
+        "total": 16
+      },
+      "negative_hits": [],
+      "research_question": "related",
+      "recommendation": "快读",
+      "decision_reason": "主题相关 14；命中: prognostics and health management, transfer learning",
+      "snippet": "Prognostics and health management (PHM) is critical for enhancing equipment reliability and reducing maintenance costs, and research on intelligent PHM has made significant progress driven by big data and deep learning…",
+      "canonical_id": "doi:10.1007/s10462-024-10820-4"
+    },
+    {
+      "id": "s2:694c4737a209f1bc09e5",
+      "title": "Digital twin-driven prognostics and health management for industrial assets",
+      "abstract": "As a facilitator of smart upgrading, digital twin (DT) is emerging as a driving force in prognostics and health management (PHM). Faults can lead to degradation or malfunction of industrial assets. Accordingly, DT-driven PHM studies are conducted to improve reliability and reduce maintenance costs of industrial assets. However, there is a lack of systematic research to analyze and summarize current DT-driven PHM applications and methodologies for industrial assets. Therefore, this paper first analyzes the application of DT in PHM from the application field, aspect, and hierarchy at application",
+      "authors": [
+        "Bin Xiao",
+        "Jingshu Zhong",
+        "Xiang-Yu Bao",
+        "Liang Chen",
+        "Jinsong Bao"
+      ],
+      "date": "2024-06-11",
+      "source": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/paper/694c4737a209f1bc09e504102b6e22c9c59f31ee",
+      "pdf": "",
+      "venue": "Scientific Reports",
+      "citations": 62,
+      "doi": "10.1038/s41598-024-63990-0",
+      "relevance_score": 16,
+      "tags": [
+        "prognostics and health management"
+      ],
+      "score_breakdown": {
+        "topic": 14,
+        "time_series": 0,
+        "dataset": 0,
+        "method": 0,
+        "freshness": 0,
+        "source": 2,
+        "negative": 0,
+        "total": 16
+      },
+      "negative_hits": [],
+      "research_question": "related",
+      "recommendation": "快读",
+      "decision_reason": "主题相关 14；命中: prognostics and health management",
+      "snippet": "As a facilitator of smart upgrading, digital twin (DT) is emerging as a driving force in prognostics and health management (PHM).",
+      "canonical_id": "doi:10.1038/s41598-024-63990-0"
+    },
+    {
       "id": "openalex:W7221599858",
       "title": "AdamW-Reptile Based Adaptive Stochastic Physics-Informed Neural Network for Remaining Useful Life Prediction",
       "abstract": "Accurate remaining useful life (RUL) prediction is critical in prognostics and health management (PHM) but remains challenging under noisy measurements, limited run-to-failure labels, and changing operating conditions. To address these issues, this study proposes the AdamW–Reptile based Adaptive Stochastic Physics-Informed Neural Network (AR-ASPINN) for RUL prediction. Time Context-Aware Transformer (TCAT) extracts long-range degradation representations from multivariate sensor sequences. An Adaptive Stochastic Physics-Informed Loss Function (ASPILF) is then introduced to combine a physics-gui",
@@ -6615,5 +8173,129 @@
       "canonical_id": "doi:10.66710/ijersem.v2i12.11"
     }
   ],
-  "ai_frontier": []
+  "ai_frontier": [
+    {
+      "id": "arxiv:2607.29095v1",
+      "title": "PiDDM: Physics-Informed Differentiable Degradation Modeling for Lithium-Ion Battery State-of-Health Prediction",
+      "abstract": "Accurate prediction of lithium-ion battery state of health (SOH) is essential for reliable energy storage operation. However, purely data-driven models may generalize poorly across cycling protocols and produce physically implausible behavior during long-term extrapolation. We developed a physics-informed differentiable degradation modeling framework (PiDDM) for battery SOH prediction. PiDDM incorporates empirical Arrhenius degradation kinetics associated with solid electrolyte interphase growth and loss of lithium inventory into the training objective, encouraging physically consistent capaci",
+      "authors": [
+        "Zeping Chen",
+        "Ruda Jian",
+        "Sachin Sigdel",
+        "Guoping Xiong",
+        "Jian-Xun Wang"
+      ],
+      "date": "2026-07-31",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2607.29095v1",
+      "pdf": "https://arxiv.org/pdf/2607.29095v1",
+      "categories": [
+        "cs.LG"
+      ],
+      "relevance_score": 26,
+      "tags": [
+        "state of health",
+        "degradation modeling",
+        "physics-informed"
+      ],
+      "is_ai_frontier": true,
+      "score_breakdown": {
+        "topic": 18,
+        "time_series": 0,
+        "dataset": 0,
+        "method": 2,
+        "freshness": 3,
+        "source": 3,
+        "negative": 0,
+        "total": 26
+      },
+      "negative_hits": [],
+      "research_question": "core_rul_phm",
+      "recommendation": "精读",
+      "decision_reason": "主题相关 18；方法可借鉴 2；近期 3；命中: state of health, degradation modeling, physics-informed",
+      "snippet": "We developed a physics-informed differentiable degradation modeling framework (PiDDM) for battery SOH prediction.",
+      "canonical_id": "arxiv:2607.29095"
+    },
+    {
+      "id": "arxiv:2607.06791v1",
+      "title": "Machine Learning-Based Battery State-of-health Prediction for Unmanned Aerial Vehicles Predictive Maintenance",
+      "abstract": "Battery state-of-health (SoH) prediction aims to estimate the remaining capacity by modeling battery degradation through its life cycle. Machine learning (ML)-based SoH models can accurately predict the battery remaining capacity based on voltage, current, and temperature. Battery SoH prediction for unmanned aerial vehicles (UAVs) is a crucial yet overlooked domain with data scarcity and high variability. Accurate battery SoH information contributes to efficient predictive maintenance, enhancing UAV profitability and flight safety. However, UAVs are compatible with a variety of batteries and t",
+      "authors": [
+        "Jiarui Xie",
+        "Lingchen Kong",
+        "Mohamed Rami Latreche",
+        "Sean Smith",
+        "Elaine Mosconi"
+      ],
+      "date": "2026-07-07",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2607.06791v1",
+      "pdf": "https://arxiv.org/pdf/2607.06791v1",
+      "categories": [
+        "cs.CE"
+      ],
+      "relevance_score": 20,
+      "tags": [
+        "predictive maintenance",
+        "transfer learning"
+      ],
+      "is_ai_frontier": true,
+      "score_breakdown": {
+        "topic": 14,
+        "time_series": 0,
+        "dataset": 0,
+        "method": 0,
+        "freshness": 3,
+        "source": 3,
+        "negative": 0,
+        "total": 20
+      },
+      "negative_hits": [],
+      "research_question": "related",
+      "recommendation": "快读",
+      "decision_reason": "主题相关 14；近期 3；命中: predictive maintenance, transfer learning",
+      "snippet": "Accurate battery SoH information contributes to efficient predictive maintenance, enhancing UAV profitability and flight safety.",
+      "canonical_id": "arxiv:2607.06791"
+    },
+    {
+      "id": "arxiv:2604.20438v1",
+      "title": "Quantum-Enhanced Recurrent Neural Networks via Variational Quantum Gating for Battery State of Health Prediction",
+      "abstract": "Accurate state-of-health (SOH) estimation for lithium-ion batteries remains a challenging problem due to complex electrochemical degradation mechanisms and long-range temporal dependencies. In this work, we propose a quantum-enhanced recurrent framework, termed QLSTM, in which variational quantum circuits are directly embedded into the gating mechanisms of long short-term memory networks. By replacing classical affine transformations with parameterized unitary operations, the proposed model introduces structured nonlinear transformations into the recurrent state-transition process. Extensive e",
+      "authors": [
+        "Yin Xu",
+        "Qinglin Liu",
+        "Li Gao",
+        "Hua Xu"
+      ],
+      "date": "2026-04-22",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2604.20438v1",
+      "pdf": "https://arxiv.org/pdf/2604.20438v1",
+      "categories": [
+        "quant-ph"
+      ],
+      "relevance_score": 28,
+      "tags": [
+        "state of health"
+      ],
+      "is_ai_frontier": true,
+      "score_breakdown": {
+        "topic": 24,
+        "time_series": 0,
+        "dataset": 0,
+        "method": 0,
+        "freshness": 1,
+        "source": 3,
+        "negative": 0,
+        "total": 28
+      },
+      "negative_hits": [],
+      "research_question": "core_rul_phm",
+      "recommendation": "精读",
+      "decision_reason": "主题相关 24；近期 1；命中: state of health",
+      "snippet": "Accurate state-of-health (SOH) estimation for lithium-ion batteries remains a challenging problem due to complex electrochemical degradation mechanisms and long-range temporal dependencies.",
+      "canonical_id": "arxiv:2604.20438",
+      "summary": "本文提出了一种量子增强的递归框架QLSTM，通过将变分量子电路嵌入长短期记忆网络的门控机制中，以提高锂离子电池健康状态的预测精度。该模型通过用参数化的单位操作替代经典的仿射变换，引入了结构化的非线性变换，旨在解决电池状态估计中的复杂性和长期依赖性问题。"
+    }
+  ]
 }
